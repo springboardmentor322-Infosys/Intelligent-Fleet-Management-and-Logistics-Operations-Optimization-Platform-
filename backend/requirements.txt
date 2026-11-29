@@ -1,0 +1,13 @@
+fastapi
+uvicorn[standard]
+sqlalchemy>=2.0
+psycopg2-binary
+alembic
+pydantic[email]
+pyjwt
+bcrypt
+redis
+celery[redis]
+openpyxl
+reportlab
+python-dotenv
