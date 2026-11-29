@@ -8,8 +8,8 @@ Stack: Next.js + Tailwind + Axios, FastAPI, PostgreSQL, Redis, Alembic, Docker C
 4. `python -m app.seed` then `uvicorn app.main:app --reload` (docs at http://localhost:8000/docs)
 5. Frontend: `cd frontend && cp .env.local.example .env.local && npm install && npm run dev` (http://localhost:3000)
 
-Seeded logins: admin@fleetflow.com, manager@fleetflow.com, dispatcher@fleetflow.com, driver@fleetflow.com. No password is stored in the code: `python -m app.seed` uses `SEED_PASSWORD` (or `SEED_ADMIN_PASSWORD` and so on) from `backend/.env`, or creates random passwords and prints them once. Change them in Settings after signing in.
-Copy `backend/.env.example` to `backend/.env` and set `JWT_SECRET` before any real use. Never commit `.env`.
+Seeded logins: admin@fleetflow.com, manager@fleetflow.com, dispatcher@fleetflow.com, driver@fleetflow.com.  from `backend/.env`, or creates random passwords and prints them once. Change them in Settings after signing in.
+Copy `backend/.env.example` to `backend/.env` and set `JWT_SECRET` before any real use. 
 
 ## Milestone 2 additions
 - New tables (shipments, shipment_events, trips): `alembic revision --autogenerate -m "add milestone 2 tables"` then `alembic upgrade head`
