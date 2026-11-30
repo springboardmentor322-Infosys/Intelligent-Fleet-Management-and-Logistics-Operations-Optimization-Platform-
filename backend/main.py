@@ -1,4 +1,4 @@
-﻿import io
+import io
 import os
 import re
 from datetime import date, datetime, timedelta, timezone
@@ -2370,9 +2370,11 @@ UPCOMING_ALERT_DAYS = 7
 
 
 def generate_maintenance_alerts(db):
-    """Creates Upcoming and Overdue alerts from the maintenance schedule.
+    """Create Upcoming and Overdue alerts without recreating existing alerts.
 
-    This function is reused later by the Celery background task.
+    Resolved alerts remain resolved when this function runs again. If a
+    maintenance record becomes overdue, any unresolved Upcoming alert for
+    that record is resolved before the Overdue alert is created.
     """
     M = models.MaintenanceRecord
     Alert = models.MaintenanceAlert
@@ -2380,9 +2382,12 @@ def generate_maintenance_alerts(db):
     window = today + timedelta(days=UPCOMING_ALERT_DAYS)
     created = {"upcoming": 0, "overdue": 0}
 
-    records = db.query(M, models.Vehicle.vehicle_number).join(
-        models.Vehicle, models.Vehicle.id == M.vehicle_id
-    ).filter(M.status.in_(["Scheduled", "In Progress"])).all()
+    records = (
+        db.query(M, models.Vehicle.vehicle_number)
+        .join(models.Vehicle, models.Vehicle.id == M.vehicle_id)
+        .filter(M.status.in_(["Scheduled", "In Progress"]))
+        .all()
+    )
 
     for record, number in records:
         if record.scheduled_date < today:
@@ -2391,7 +2396,10 @@ def generate_maintenance_alerts(db):
                 f"{number}: {record.category} was due on "
                 f"{record.scheduled_date.isoformat()} and is not completed."
             )
-        elif record.status == "Scheduled" and record.scheduled_date <= window:
+        elif (
+            record.status == "Scheduled"
+            and record.scheduled_date <= window
+        ):
             alert_type = "Upcoming"
             message = (
                 f"{number}: {record.category} is scheduled for "
@@ -2400,36 +2408,41 @@ def generate_maintenance_alerts(db):
         else:
             continue
 
-        exists = db.query(Alert).filter(
-            Alert.maintenance_id == record.id,
-            Alert.alert_type == alert_type,
-            Alert.status == "Unresolved",
-        ).first()
-
-        if exists:
-            continue
-
+        # Once a record is overdue, its old unresolved Upcoming alert
+        # should no longer remain open.
         if alert_type == "Overdue":
-            for old in db.query(Alert).filter(
+            old_upcoming_alerts = db.query(Alert).filter(
                 Alert.maintenance_id == record.id,
                 Alert.alert_type == "Upcoming",
                 Alert.status == "Unresolved",
-            ).all():
-                old.status = "Resolved"
+            ).all()
+            for old_alert in old_upcoming_alerts:
+                old_alert.status = "Resolved"
 
-        db.add(Alert(
-            maintenance_id=record.id,
-            alert_type=alert_type,
-            vehicle_id=record.vehicle_id,
-            scheduled_date=record.scheduled_date,
-            message=message,
-            status="Unresolved",
-            created_at=datetime.now(timezone.utc),
-        ))
+        # Check both unresolved and resolved alerts. This makes generation
+        # idempotent: resolving an alert does not cause it to be recreated.
+        existing_alert = db.query(Alert).filter(
+            Alert.maintenance_id == record.id,
+            Alert.alert_type == alert_type,
+        ).first()
+
+        if existing_alert:
+            continue
+
+        db.add(
+            Alert(
+                maintenance_id=record.id,
+                alert_type=alert_type,
+                vehicle_id=record.vehicle_id,
+                scheduled_date=record.scheduled_date,
+                message=message,
+                status="Unresolved",
+                created_at=datetime.now(timezone.utc),
+            )
+        )
         created[alert_type.lower()] += 1
 
     db.commit()
-
     return created
 
 
@@ -2476,6 +2489,17 @@ def create_maintenance_alert(
     if data.status not in ALERT_STATUSES:
         raise HTTPException(
             status_code=400, detail="Alert status must be Unresolved or Resolved"
+        )
+
+    existing_alert = db.query(models.MaintenanceAlert).filter(
+        models.MaintenanceAlert.maintenance_id == data.maintenance_id,
+        models.MaintenanceAlert.alert_type == data.alert_type,
+    ).first()
+
+    if existing_alert:
+        raise HTTPException(
+            status_code=409,
+            detail="An alert of this type already exists for this maintenance record",
         )
 
     alert = models.MaintenanceAlert(
