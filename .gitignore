@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Node
+node_modules/
+.next/
+
+# Secrets and local settings: never commit these
+.env
+.env.*
+!.env.example
+!.env.local.example
+
+# Generated files and local databases
+generated_reports/
+*.db
+
+# Editor and system files
+.vscode/
+.DS_Store
+Thumbs.db
