@@ -1,6 +1,7 @@
 
 import { useCallback, useEffect, useMemo, useState } from "react";
 import {
+  WS_BASE_URL,
   getDrivers,
   getVehicles,
   getSelectedDriverTrips,
@@ -259,12 +260,9 @@ function SharedDriverWorkspace({ token, onLogout }) {
     function connect() {
         if (cancelled) return;
 
-        const protocol =
-        window.location.protocol === "https:" ? "wss:" : "ws:";
-
         const wsUrl =
-        `${protocol}//localhost:8000/driver-locations/ws` +
-        `?token=${encodeURIComponent(token)}`;
+          `${WS_BASE_URL}/driver-locations/ws` +
+          `?token=${encodeURIComponent(token)}`;
 
         socket = new WebSocket(wsUrl);
 

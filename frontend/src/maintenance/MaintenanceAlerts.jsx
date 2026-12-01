@@ -1,5 +1,5 @@
 
-import { useEffect, useState } from "react";
+import { useCallback, useEffect, useState } from "react";
 import { getMaintenanceAlerts } from "../api";
 import {
   Bell,
@@ -17,7 +17,9 @@ function MaintenanceAlerts({ token }) {
   const [error, setError] = useState("");
   const [filter, setFilter] = useState("all");
 
-  const loadAlerts = async () => {
+  const loadAlerts = useCallback(async () => {
+    if (!token) return;
+
     setLoading(true);
     setError("");
 
@@ -30,11 +32,13 @@ function MaintenanceAlerts({ token }) {
           : data?.items || data?.alerts || []
       );
     } catch (err) {
-      setError(err.message || "Unable to load maintenance alerts.");
+      setError(
+        err.message || "Unable to load maintenance alerts."
+      );
     } finally {
       setLoading(false);
     }
-  };
+  }, [token]);
 
   useEffect(() => {
     if (!token) return;
@@ -42,29 +46,36 @@ function MaintenanceAlerts({ token }) {
     let cancelled = false;
 
     const fetchAlerts = async () => {
-        try {
+      setLoading(true);
+      setError("");
+
+      try {
         const result = await getMaintenanceAlerts(token);
 
         if (!cancelled) {
-            setAlerts(Array.isArray(result) ? result : []);
+          setAlerts(
+            Array.isArray(result)
+              ? result
+              : result?.items || result?.alerts || []
+          );
         }
-        } catch (err) {
+      } catch (err) {
         if (!cancelled) {
-            setError(err.message || "Unable to load maintenance alerts.");
+          setError(err.message || "Unable to load maintenance alerts.");
         }
-        } finally {
+      } finally {
         if (!cancelled) {
-            setLoading(false);
+          setLoading(false);
         }
-        }
+      }
     };
 
     fetchAlerts();
 
     return () => {
-        cancelled = true;
+      cancelled = true;
     };
-    }, [token]);
+  }, [token]);
 
   const formatDate = (date) => {
     if (!date) return "—";
@@ -173,7 +184,9 @@ function MaintenanceAlerts({ token }) {
               <button
                 key={item}
                 className={
-                  filter === item ? "alert-filter active" : "alert-filter"
+                  filter === item
+                    ? "alert-filter active"
+                    : "alert-filter"
                 }
                 onClick={() => setFilter(item)}
               >
@@ -215,9 +228,7 @@ function MaintenanceAlerts({ token }) {
                       </strong>
                     </td>
 
-                    <td>
-                      {alert.maintenance_type}
-                    </td>
+                    <td>{alert.maintenance_type}</td>
 
                     <td>
                       {formatDate(alert.scheduled_date)}

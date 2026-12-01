@@ -2,6 +2,7 @@
 import { useEffect, useMemo, useState, useRef, useCallback, } from "react";
 import { formatISTTimestamp } from "./utils/dateUtils";
 import {
+  WS_BASE_URL,
   apiRequest,
   login,
   registerUser,
@@ -1005,11 +1006,8 @@ useEffect(() => {
   function connect() {
     if (cancelled) return;
 
-    const protocol =
-      window.location.protocol === "https:" ? "wss:" : "ws:";
-
     const wsUrl =
-      `${protocol}//localhost:8000/driver-locations/ws` +
+      `${WS_BASE_URL}/driver-locations/ws` +
       `?token=${encodeURIComponent(token)}`;
 
     socket = new WebSocket(wsUrl);

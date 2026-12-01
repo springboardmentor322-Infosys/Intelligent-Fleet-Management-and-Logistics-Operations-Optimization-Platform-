@@ -482,13 +482,16 @@ def get_maintenance_alerts(
     today = date.today()
     upcoming_limit = today + timedelta(days=days_ahead)
 
-    records = db.query(Maintenance).order_by(
-        Maintenance.scheduled_date.asc()
-    ).all()
+    records = (
+        db.query(Maintenance, Vehicle.registration_number)
+        .outerjoin(Vehicle, Maintenance.vehicle_id == Vehicle.id)
+        .order_by(Maintenance.scheduled_date.asc())
+        .all()
+    )
 
     alerts = []
 
-    for record in records:
+    for record, registration_number in records:
 
         alert_status = None
 
@@ -525,6 +528,7 @@ def get_maintenance_alerts(
             "actual_cost": record.actual_cost,
             "maintenance_status": record.status,
             "alert_status": alert_status,
+            "registration_number": registration_number,
         })
 
     return alerts

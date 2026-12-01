@@ -1,0 +1,43 @@
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+**/.env
+**/.env.*
+!**/.env.example
+
+# Node.js dependencies and build output
+node_modules/
+**/node_modules/
+frontend/dist/
+dist/
+
+# Python virtual environments
+venv/
+.venv/
+**/venv/
+**/.venv/
+
+# Python cache files
+__pycache__/
+**/__pycache__/
+*.py[cod]
+
+# Test and tool caches
+.pytest_cache/
+**/.pytest_cache/
+.mypy_cache/
+**/.mypy_cache/
+.coverage
+htmlcov/
+
+# Celery generated schedule files
+celerybeat-schedule*
+**/celerybeat-schedule*
+
+# Database backups
+*.dump
+*.sql.backup
+
+# Logs
+*.log
