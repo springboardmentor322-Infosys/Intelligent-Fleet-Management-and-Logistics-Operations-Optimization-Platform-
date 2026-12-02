@@ -576,6 +576,25 @@ def cancel_trip(trip_id: int, user=Depends(DISPATCH), db: Session = Depends(get_
     return trip_out(t)
 
 
+@app.delete("/trips/{trip_id}", status_code=204)
+def delete_trip(trip_id: int, user=Depends(DISPATCH), db: Session = Depends(get_db)):
+    """Remove a trip that never ran (Planned) or was cancelled. Completed trips are kept
+    because reports and driver statistics are built from them; trips in progress must be
+    cancelled first. Shipments on the trip become unassigned again."""
+    t = get_trip(db, trip_id)
+    if t.status not in ("Planned", "Cancelled"):
+        raise HTTPException(
+            409, "Only planned or cancelled trips can be deleted "
+                 "(cancel a trip in progress first; completed trips are kept for reports)")
+    shipments.on_trip_cancel(t, user.username)  # open shipments go back to Created
+    for s in list(t.shipments):                 # any other shipment keeps its history
+        s.trip = None
+    db.query(models.RouteChange).filter_by(trip_id=t.id).delete()
+    db.query(models.DriverAssignment).filter_by(trip_id=t.id).delete()
+    db.delete(t)
+    db.commit()
+
+
 # ---------- Live tracking ----------
 PING_HISTORY_SECONDS = 10  # keep at most one history point per vehicle per 10 s
 

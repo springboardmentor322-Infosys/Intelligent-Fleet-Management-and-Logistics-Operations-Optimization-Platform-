@@ -185,6 +185,20 @@ export default function Trips({ canDispatch, setError }) {
     if (window.confirm(`Cancel trip #${t.id}?`)) act(t, "cancel");
   }
 
+  // Only planned or cancelled trips can be removed; the server enforces it too.
+  async function remove(t) {
+    if (!window.confirm(`Delete trip #${t.id} (${t.origin} → ${t.destination}) for good? Its shipments become unassigned again.`)) return;
+    setError("");
+    setNote("");
+    try {
+      await api(`/trips/${t.id}`, { method: "DELETE" });
+      setNote(`Trip #${t.id} (${t.origin} → ${t.destination}) was deleted.`);
+      load();
+    } catch (e) {
+      setError(e.message);
+    }
+  }
+
   // ---- Route options for a planned trip ----
   async function openRoutes(t) {
     setError("");
@@ -545,7 +559,6 @@ export default function Trips({ canDispatch, setError }) {
                             <>
                               <button className="secondary-button" onClick={() => act(t, "start")}>Start</button>
                               <button className="secondary-button" disabled={busy} onClick={() => openRoutes(t)}>Route</button>
-                              <button className="secondary-button" onClick={() => edit(t)}>Edit</button>
                             </>
                           )}
                           {t.status === "In Progress" && (
@@ -554,9 +567,17 @@ export default function Trips({ canDispatch, setError }) {
                               <button className="secondary-button" disabled={busy} onClick={() => openReroute(t)}>Reroute check</button>
                             </>
                           )}
+                          <button className="secondary-button" disabled={t.status !== "Planned"}
+                            title={t.status === "Planned" ? "Edit this trip" : "Only planned trips can be edited"}
+                            onClick={() => edit(t)}>Edit</button>
                           {(t.status === "Planned" || t.status === "In Progress") && (
                             <button className="secondary-button" onClick={() => cancel(t)}>Cancel</button>
                           )}
+                          <button className="secondary-button danger" disabled={t.status !== "Planned" && t.status !== "Cancelled"}
+                            title={t.status === "Planned" || t.status === "Cancelled" ? "Delete this trip"
+                              : t.status === "In Progress" ? "Cancel the trip first, then delete it"
+                              : "Completed trips are kept for reports"}
+                            onClick={() => remove(t)}>Delete</button>
                         </div>
                       </td>
                     )}

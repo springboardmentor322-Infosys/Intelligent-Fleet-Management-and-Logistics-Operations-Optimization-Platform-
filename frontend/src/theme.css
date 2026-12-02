@@ -324,3 +324,6 @@ td .secondary-button + .secondary-button, td .primary-button + .secondary-button
 .notif-body p { margin: 4px 0; font-size: 14px; }
 .notif-body small { color: var(--text-faint); }
 @media (max-width: 560px) { .notif { flex-wrap: wrap; } }
+
+.secondary-button.danger:not(:disabled) { color: #fca5a5; border-color: rgba(248, 113, 113, 0.45); }
+.secondary-button.danger:not(:disabled):hover { background: rgba(248, 113, 113, 0.15); }
