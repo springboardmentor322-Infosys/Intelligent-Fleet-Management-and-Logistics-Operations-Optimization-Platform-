@@ -1,0 +1,32 @@
+
+# Environment secrets
+.env
+.env.*
+!.env.example
+**/.env
+**/.env.*
+!**/.env.example
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Node.js
+node_modules/
+dist/
+build/
+.next/
+
+# Local database backup and credentials
+fleetflow-pre-milestone2.sql
+auth_backup.py
+
+# Logs
+*.log
+
+# Accidental and backup files
+ntent .gitignore
+frontend/src/App-backup.jsx

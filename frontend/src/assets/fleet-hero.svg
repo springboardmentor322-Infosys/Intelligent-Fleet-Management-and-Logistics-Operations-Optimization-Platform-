@@ -1,0 +1,163 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="720" viewBox="0 0 1000 720" fill="none">
+  <defs>
+    <linearGradient id="canvas" x1="115" y1="81" x2="881" y2="694" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F4FAF9"/>
+      <stop offset="1" stop-color="#E7F2F0"/>
+    </linearGradient>
+    <linearGradient id="road" x1="190" y1="535" x2="848" y2="683" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#D6E5E2"/>
+      <stop offset="1" stop-color="#C4D9D5"/>
+    </linearGradient>
+    <linearGradient id="truckCab" x1="284" y1="477" x2="423" y2="598" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#21A887"/>
+      <stop offset="1" stop-color="#087C67"/>
+    </linearGradient>
+    <linearGradient id="operatorJacket" x1="684" y1="427" x2="851" y2="654" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#143B58"/>
+      <stop offset="1" stop-color="#0B253B"/>
+    </linearGradient>
+    <filter id="shadow" x="0" y="0" width="110%" height="120%" color-interpolation-filters="sRGB">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="13"/>
+      <feOffset dy="10"/>
+      <feComponentTransfer><feFuncA type="linear" slope=".13"/></feComponentTransfer>
+      <feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="softShadow" x="0" y="0" width="120%" height="130%" color-interpolation-filters="sRGB">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="8"/>
+      <feOffset dy="5"/>
+      <feComponentTransfer><feFuncA type="linear" slope=".12"/></feComponentTransfer>
+      <feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <rect x="28" y="22" width="944" height="676" rx="38" fill="url(#canvas)"/>
+  <circle cx="745" cy="251" r="194" fill="#D8EEE8"/>
+  <circle cx="229" cy="229" r="129" fill="#E5F1EF"/>
+  <path d="M72 492c87-103 186-133 287-89 106 47 173 43 266-45 89-84 191-82 301-3" stroke="#C5DDD8" stroke-width="2" stroke-dasharray="7 10"/>
+  <path d="M89 544c101-75 200-89 296-43 83 40 159 38 251-29 94-68 193-64 286 7" stroke="#D1E4E0" stroke-width="2" stroke-dasharray="6 11"/>
+
+  <g filter="url(#shadow)">
+    <rect x="75" y="72" width="382" height="255" rx="21" fill="white"/>
+    <path d="M76 93c0-11.598 9.402-21 21-21h340c11.598 0 21 9.402 21 21v28H76V93Z" fill="#F9FBFB"/>
+    <circle cx="102" cy="96" r="4" fill="#E46B68"/>
+    <circle cx="117" cy="96" r="4" fill="#E7B94F"/>
+    <circle cx="132" cy="96" r="4" fill="#54BE91"/>
+    <text x="160" y="101" fill="#617A82" font-family="Arial,sans-serif" font-size="11" font-weight="700" letter-spacing="1.3">LIVE FLEET MAP</text>
+    <rect x="89" y="137" width="354" height="172" rx="13" fill="#EDF5F3"/>
+    <path d="M102 174h328M102 211h328M102 248h328M102 285h328M141 147v150M188 147v150M235 147v150M282 147v150M329 147v150M376 147v150" stroke="#DCEAE7" stroke-width="1"/>
+    <path d="M110 268c42-49 66-10 105-51 38-41 43-49 83-34 39 15 48 69 82 53 20-9 24-43 49-47" stroke="#20A786" stroke-width="4" stroke-linecap="round" stroke-dasharray="2 8"/>
+    <path d="M111 269c41-49 64-11 104-52 39-40 43-49 83-34" stroke="#20A786" stroke-width="2" stroke-linecap="round"/>
+    <circle cx="110" cy="269" r="7" fill="#fff" stroke="#149579" stroke-width="3"/>
+    <circle cx="430" cy="188" r="7" fill="#fff" stroke="#149579" stroke-width="3"/>
+    <g transform="translate(265 170)">
+      <path d="M0 9.5C0 4.253 4.253 0 9.5 0S19 4.253 19 9.5c0 7.125-9.5 17.5-9.5 17.5S0 16.625 0 9.5Z" fill="#159B7A"/>
+      <circle cx="9.5" cy="9.5" r="3.2" fill="white"/>
+    </g>
+    <g transform="translate(370 232)">
+      <path d="M0 9.5C0 4.253 4.253 0 9.5 0S19 4.253 19 9.5c0 7.125-9.5 17.5-9.5 17.5S0 16.625 0 9.5Z" fill="#143B58"/>
+      <circle cx="9.5" cy="9.5" r="3.2" fill="white"/>
+    </g>
+    <g transform="translate(123 151)">
+      <rect width="77" height="21" rx="10.5" fill="white"/>
+      <circle cx="12" cy="10.5" r="3" fill="#24A784"/>
+      <text x="21" y="14" fill="#4F6971" font-family="Arial,sans-serif" font-size="8" font-weight="700">NORTH HUB</text>
+    </g>
+  </g>
+
+  <g filter="url(#softShadow)">
+    <rect x="583" y="67" width="325" height="214" rx="21" fill="white"/>
+    <text x="608" y="101" fill="#18364D" font-family="Arial,sans-serif" font-size="13" font-weight="700">Fleet overview</text>
+    <text x="608" y="119" fill="#81949A" font-family="Arial,sans-serif" font-size="9">Operations snapshot</text>
+    <rect x="608" y="139" width="130" height="56" rx="11" fill="#F1F7F5"/>
+    <rect x="750" y="139" width="132" height="56" rx="11" fill="#F1F7F5"/>
+    <text x="621" y="159" fill="#71858B" font-family="Arial,sans-serif" font-size="8" font-weight="700">ACTIVE VEHICLES</text>
+    <text x="621" y="183" fill="#18364D" font-family="Arial,sans-serif" font-size="22" font-weight="700">28</text>
+    <circle cx="714" cy="174" r="12" fill="#D8F2E9"/>
+    <path d="m709 174 4 4 7-9" stroke="#139775" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="764" y="159" fill="#71858B" font-family="Arial,sans-serif" font-size="8" font-weight="700">ON-TIME RATE</text>
+    <text x="764" y="183" fill="#18364D" font-family="Arial,sans-serif" font-size="22" font-weight="700">96%</text>
+    <path d="M782 243v-19m24 19v-37m24 37v-27m24 27v-45m24 45v-29" stroke="#20A786" stroke-width="10" stroke-linecap="round"/>
+    <path d="M774 247h94" stroke="#E4EEEB" stroke-width="2"/>
+    <text x="608" y="250" fill="#83959A" font-family="Arial,sans-serif" font-size="8">MON</text>
+    <text x="644" y="250" fill="#83959A" font-family="Arial,sans-serif" font-size="8">TUE</text>
+    <text x="680" y="250" fill="#83959A" font-family="Arial,sans-serif" font-size="8">WED</text>
+  </g>
+
+  <g filter="url(#softShadow)">
+    <rect x="557" y="314" width="353" height="68" rx="16" fill="white"/>
+    <circle cx="591" cy="348" r="18" fill="#E2F4EE"/>
+    <path d="M583 348h15m-6-6 6 6-6 6" stroke="#11866C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="622" y="343" fill="#18364D" font-family="Arial,sans-serif" font-size="11" font-weight="700">Route 04 · North Hub → South Depot</text>
+    <text x="622" y="360" fill="#81949A" font-family="Arial,sans-serif" font-size="9">Delivery in progress · 12 min from next stop</text>
+    <rect x="816" y="334" width="72" height="26" rx="13" fill="#E8F6F1"/>
+    <circle cx="829" cy="347" r="3" fill="#20A786"/>
+    <text x="838" y="350" fill="#138469" font-family="Arial,sans-serif" font-size="8" font-weight="700">ON ROUTE</text>
+  </g>
+
+  <path d="M103 574c172-73 334-84 490-31 135 47 229 46 320-3v96H103v-62Z" fill="url(#road)"/>
+  <path d="M117 584c168-63 315-71 459-28 120 36 225 37 318-3" stroke="white" stroke-width="4" stroke-dasharray="20 17" opacity=".8"/>
+  <path d="M103 574c172-73 334-84 490-31 135 47 229 46 320-3" stroke="#B7D1CC" stroke-width="2"/>
+
+  <g filter="url(#softShadow)">
+    <ellipse cx="353" cy="593" rx="191" ry="23" fill="#759E96" opacity=".2"/>
+    <rect x="164" y="492" width="214" height="91" rx="12" fill="#F9FCFB"/>
+    <path d="M175 492h191a12 12 0 0 1 12 12v9H164v-9a12 12 0 0 1 11-12Z" fill="#19A17F"/>
+    <path d="M179 514h185v54H179z" fill="#F5FAF9"/>
+    <path d="M194 527h117v4H194zM194 538h86v4h-86z" fill="#D8E6E3"/>
+    <rect x="327" y="527" width="25" height="23" rx="4" fill="#E2F1ED"/>
+    <path d="M164 548h214v26a9 9 0 0 1-9 9H173a9 9 0 0 1-9-9v-26Z" fill="#E9F2F0"/>
+    <circle cx="211" cy="579" r="18" fill="#16384B"/>
+    <circle cx="211" cy="579" r="8" fill="#BDD1CE"/>
+    <circle cx="337" cy="579" r="18" fill="#16384B"/>
+    <circle cx="337" cy="579" r="8" fill="#BDD1CE"/>
+    <rect x="194" y="546" width="68" height="4" rx="2" fill="#20A786"/>
+    <text x="194" y="563" fill="#54716F" font-family="Arial,sans-serif" font-size="8" font-weight="700">FLEETFLOW</text>
+  </g>
+
+  <g filter="url(#softShadow)">
+    <ellipse cx="505" cy="603" rx="101" ry="17" fill="#759E96" opacity=".19"/>
+    <path d="M432 533c0-8.837 7.163-16 16-16h66c7.18 0 13 5.82 13 13v49H432v-46Z" fill="#163D56"/>
+    <path d="M448 530h28v23h-28v-23ZM484 530h27v23h-27v-23Z" fill="#C8E6DF"/>
+    <rect x="443" y="559" width="76" height="20" rx="4" fill="#20A786"/>
+    <circle cx="452" cy="582" r="12" fill="#143449"/>
+    <circle cx="452" cy="582" r="5" fill="#B7CECA"/>
+    <circle cx="502" cy="582" r="12" fill="#143449"/>
+    <circle cx="502" cy="582" r="5" fill="#B7CECA"/>
+    <path d="M449 565h61" stroke="#C9F0E3" stroke-width="2" opacity=".8"/>
+  </g>
+
+  <g>
+    <path d="M723 520c0-27 19-49 45-49h37c25 0 45 22 45 49v95H723v-95Z" fill="url(#operatorJacket)"/>
+    <path d="M762 441c0-26 18-45 42-45s42 19 42 45v38c0 25-18 43-42 43s-42-18-42-43v-38Z" fill="#D99D79"/>
+    <path d="M756 447c-6-43 18-70 54-70 31 0 52 22 49 57-11-1-18-8-23-18-10 13-35 22-80 19Z" fill="#183B53"/>
+    <path d="M793 477c7 5 15 5 22 0" stroke="#A76151" stroke-width="2" stroke-linecap="round"/>
+    <circle cx="789" cy="455" r="2.5" fill="#274151"/>
+    <circle cx="822" cy="455" r="2.5" fill="#274151"/>
+    <path d="m732 521 45 20 27 42-32 15-48-43c-9-10-5-28 8-34Z" fill="#D99D79"/>
+    <path d="m824 523-32 28-20-17 25-31c9-11 27-6 27 8v12Z" fill="#D99D79"/>
+    <rect x="755" y="543" width="99" height="65" rx="9" transform="rotate(-9 755 543)" fill="#142F44"/>
+    <rect x="763" y="550" width="82" height="48" rx="5" transform="rotate(-9 763 550)" fill="#EAF4F2"/>
+    <path d="m779 582 19-18 11 11 17-23" stroke="#20A786" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="782" cy="576" r="3" fill="#20A786"/>
+    <circle cx="809" cy="576" r="3" fill="#20A786"/>
+  </g>
+
+  <g filter="url(#softShadow)">
+    <rect x="81" y="365" width="171" height="68" rx="15" fill="white"/>
+    <circle cx="109" cy="399" r="17" fill="#E3F4EE"/>
+    <path d="M101 399h16m-8-8v16" stroke="#13896E" stroke-width="2" stroke-linecap="round"/>
+    <text x="137" y="393" fill="#7A8D91" font-family="Arial,sans-serif" font-size="8" font-weight="700">DRIVERS AVAILABLE</text>
+    <text x="137" y="415" fill="#18364D" font-family="Arial,sans-serif" font-size="18" font-weight="700">12 drivers</text>
+  </g>
+  <g filter="url(#softShadow)">
+    <rect x="778" y="406" width="145" height="54" rx="14" fill="white"/>
+    <circle cx="803" cy="433" r="14" fill="#E6F2F8"/>
+    <path d="m797 433 4 4 8-9" stroke="#237D9A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="825" y="429" fill="#7A8D91" font-family="Arial,sans-serif" font-size="8" font-weight="700">DELIVERIES</text>
+    <text x="825" y="445" fill="#18364D" font-family="Arial,sans-serif" font-size="13" font-weight="700">On schedule</text>
+  </g>
+
+  <circle cx="518" cy="426" r="4" fill="#20A786"/>
+  <circle cx="518" cy="426" r="10" stroke="#20A786" stroke-opacity=".24" stroke-width="3"/>
+  <circle cx="528" cy="433" r="2" fill="#143B58"/>
+</svg>
