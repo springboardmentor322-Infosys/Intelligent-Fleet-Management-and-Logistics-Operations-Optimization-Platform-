@@ -1,0 +1,3089 @@
+{
+  "vehicles": [
+    {
+      "id": "VH-1042",
+      "name": "Mercedes Sprinter",
+      "plate": "KA 03 MN 4821",
+      "type": "Van",
+      "capacity": "1,200 kg",
+      "fuelType": "Diesel",
+      "driver": "Arjun Mehta",
+      "status": "On route",
+      "fuel": 78,
+      "mileage": 42860,
+      "location": "Whitefield, Bengaluru",
+      "lat": 12.9698,
+      "lng": 77.75,
+      "speed": 48.5,
+      "gpsDeviceId": "GPS-SIM-1042",
+      "gpsSource": "SIMULATED_TELEMATICS",
+      "lastPingAt": "2026-11-25T09:10:00Z",
+      "service": "2026-12-04",
+      "color": "#d9e9e4"
+    },
+    {
+      "id": "VH-1038",
+      "name": "Tata Ace Gold",
+      "plate": "KA 05 AB 2207",
+      "type": "Mini truck",
+      "capacity": "750 kg",
+      "fuelType": "Diesel",
+      "driver": "Priya Nair",
+      "status": "Available",
+      "fuel": 92,
+      "mileage": 28640,
+      "location": "Yeshwanthpur, Bengaluru",
+      "lat": 13.0285,
+      "lng": 77.5407,
+      "speed": 0.0,
+      "gpsDeviceId": "GPS-SIM-1038",
+      "gpsSource": "SIMULATED_TELEMATICS",
+      "lastPingAt": "2026-11-25T09:05:00Z",
+      "service": "2026-12-18",
+      "color": "#f5e5d8"
+    },
+    {
+      "id": "VH-1031",
+      "name": "Ashok Leyland Dost",
+      "plate": "KA 51 MC 9012",
+      "type": "Truck",
+      "capacity": "1,500 kg",
+      "fuelType": "Diesel",
+      "driver": "Ravi Kumar",
+      "status": "On route",
+      "fuel": 46,
+      "mileage": 63120,
+      "location": "Electronic City, Bengaluru",
+      "lat": 12.8452,
+      "lng": 77.6602,
+      "speed": 34.0,
+      "gpsDeviceId": "GPS-SIM-1031",
+      "gpsSource": "SIMULATED_TELEMATICS",
+      "lastPingAt": "2026-11-25T09:12:00Z",
+      "service": "2026-12-10",
+      "color": "#e8e4f4"
+    },
+    {
+      "id": "VH-1026",
+      "name": "Mahindra Bolero Pik-Up",
+      "plate": "KA 04 CD 7715",
+      "type": "Pickup",
+      "capacity": "1,000 kg",
+      "fuelType": "Diesel",
+      "driver": "Unassigned",
+      "status": "In service",
+      "fuel": 35,
+      "mileage": 51420,
+      "location": "Service centre",
+      "lat": 12.9611,
+      "lng": 77.6387,
+      "speed": 0.0,
+      "gpsDeviceId": "GPS-SIM-1026",
+      "gpsSource": "SIMULATED_TELEMATICS",
+      "lastPingAt": "2026-11-25T08:30:00Z",
+      "service": "2026-11-28",
+      "color": "#e8ebef"
+    },
+    {
+      "id": "VH-1019",
+      "name": "Force Traveller",
+      "plate": "KA 02 EF 3654",
+      "type": "Van",
+      "capacity": "900 kg",
+      "fuelType": "Diesel",
+      "driver": "Nisha Rao",
+      "status": "On route",
+      "fuel": 84,
+      "mileage": 37810,
+      "location": "Indiranagar, Bengaluru",
+      "lat": 12.9784,
+      "lng": 77.6408,
+      "speed": 41.2,
+      "gpsDeviceId": "GPS-SIM-1019",
+      "gpsSource": "SIMULATED_TELEMATICS",
+      "lastPingAt": "2026-11-25T09:11:00Z",
+      "service": "2026-12-12",
+      "color": "#f1ead8"
+    },
+    {
+      "id": "VH-1018",
+      "name": "Eicher Pro 2049",
+      "plate": "KA 01 GH 5120",
+      "type": "Truck",
+      "capacity": "2,200 kg",
+      "fuelType": "Diesel",
+      "driver": "Vikram Shetty",
+      "status": "On route",
+      "fuel": 71,
+      "mileage": 48920,
+      "location": "Hebbal, Bengaluru",
+      "lat": 13.0358,
+      "lng": 77.597,
+      "speed": 52.0,
+      "gpsDeviceId": "GPS-SIM-1018",
+      "gpsSource": "SIMULATED_TELEMATICS",
+      "lastPingAt": "2026-11-25T09:14:00Z",
+      "service": "2026-12-20",
+      "color": "#dbeafe"
+    },
+    {
+      "id": "VH-1017",
+      "name": "BharatBenz 1217C",
+      "plate": "KA 53 JK 8412",
+      "type": "Truck",
+      "capacity": "4,500 kg",
+      "fuelType": "Diesel",
+      "driver": "Karthik Reddy",
+      "status": "Available",
+      "fuel": 88,
+      "mileage": 71400,
+      "location": "Peenya, Bengaluru",
+      "lat": 13.0285,
+      "lng": 77.5197,
+      "speed": 0.0,
+      "gpsDeviceId": "GPS-SIM-1017",
+      "gpsSource": "SIMULATED_TELEMATICS",
+      "lastPingAt": "2026-11-25T09:02:00Z",
+      "service": "2026-12-22",
+      "color": "#dcfce7"
+    },
+    {
+      "id": "VH-1016",
+      "name": "Tata 407 Gold",
+      "plate": "KA 05 LM 6239",
+      "type": "Truck",
+      "capacity": "2,500 kg",
+      "fuelType": "Diesel",
+      "driver": "Suresh Babu",
+      "status": "On route",
+      "fuel": 63,
+      "mileage": 59200,
+      "location": "Koramangala, Bengaluru",
+      "lat": 12.9352,
+      "lng": 77.6245,
+      "speed": 38.4,
+      "gpsDeviceId": "GPS-SIM-1016",
+      "gpsSource": "SIMULATED_TELEMATICS",
+      "lastPingAt": "2026-11-25T09:13:00Z",
+      "service": "2026-12-15",
+      "color": "#fef3c7"
+    },
+    {
+      "id": "VH-1015",
+      "name": "Maruti Super Carry",
+      "plate": "KA 03 NP 1945",
+      "type": "Mini truck",
+      "capacity": "740 kg",
+      "fuelType": "CNG",
+      "driver": "Deepak Verma",
+      "status": "Available",
+      "fuel": 95,
+      "mileage": 18450,
+      "location": "Jayanagar, Bengaluru",
+      "lat": 12.925,
+      "lng": 77.5838,
+      "speed": 0.0,
+      "gpsDeviceId": "GPS-SIM-1015",
+      "gpsSource": "SIMULATED_TELEMATICS",
+      "lastPingAt": "2026-11-25T08:55:00Z",
+      "service": "2027-01-05",
+      "color": "#e0f2fe"
+    },
+    {
+      "id": "VH-1014",
+      "name": "Piaggio Porter 1000",
+      "plate": "KA 41 QR 3381",
+      "type": "Mini truck",
+      "capacity": "1,000 kg",
+      "fuelType": "CNG",
+      "driver": "Ananya Iyer",
+      "status": "On route",
+      "fuel": 57,
+      "mileage": 24110,
+      "location": "MG Road, Bengaluru",
+      "lat": 12.9751,
+      "lng": 77.6068,
+      "speed": 29.5,
+      "gpsDeviceId": "GPS-SIM-1014",
+      "gpsSource": "SIMULATED_TELEMATICS",
+      "lastPingAt": "2026-11-25T09:15:00Z",
+      "service": "2026-12-28",
+      "color": "#fae8ff"
+    },
+    {
+      "id": "VH-1013",
+      "name": "Tata Ultra T.7 Electric",
+      "plate": "KA 01 EV 7701",
+      "type": "Truck",
+      "capacity": "3,000 kg",
+      "fuelType": "Electric",
+      "driver": "Rohan Kulkarni",
+      "status": "On route",
+      "fuel": 79,
+      "mileage": 14300,
+      "location": "Marathahalli, Bengaluru",
+      "lat": 12.9569,
+      "lng": 77.7011,
+      "speed": 44.0,
+      "gpsDeviceId": "GPS-SIM-1013",
+      "gpsSource": "SIMULATED_TELEMATICS",
+      "lastPingAt": "2026-11-25T09:16:00Z",
+      "service": "2027-01-12",
+      "color": "#d1fae5"
+    },
+    {
+      "id": "VH-1012",
+      "name": "Mahindra Furio 7",
+      "plate": "KA 04 ST 4509",
+      "type": "Truck",
+      "capacity": "3,800 kg",
+      "fuelType": "Diesel",
+      "driver": "Manoj Gowda",
+      "status": "Available",
+      "fuel": 81,
+      "mileage": 46700,
+      "location": "Yelahanka, Bengaluru",
+      "lat": 13.1007,
+      "lng": 77.5963,
+      "speed": 0.0,
+      "gpsDeviceId": "GPS-SIM-1012",
+      "gpsSource": "SIMULATED_TELEMATICS",
+      "lastPingAt": "2026-11-25T08:50:00Z",
+      "service": "2026-12-19",
+      "color": "#fee2e2"
+    },
+    {
+      "id": "VH-1011",
+      "name": "Ashok Leyland Bada Dost",
+      "plate": "KA 51 UV 6624",
+      "type": "Pickup",
+      "capacity": "1,860 kg",
+      "fuelType": "Diesel",
+      "driver": "Kavitha Menon",
+      "status": "On route",
+      "fuel": 68,
+      "mileage": 32900,
+      "location": "KR Puram, Bengaluru",
+      "lat": 13.0012,
+      "lng": 77.6953,
+      "speed": 46.8,
+      "gpsDeviceId": "GPS-SIM-1011",
+      "gpsSource": "SIMULATED_TELEMATICS",
+      "lastPingAt": "2026-11-25T09:17:00Z",
+      "service": "2026-12-25",
+      "color": "#e0e7ff"
+    },
+    {
+      "id": "VH-1010",
+      "name": "Tata Intra V30",
+      "plate": "KA 02 WX 9183",
+      "type": "Pickup",
+      "capacity": "1,300 kg",
+      "fuelType": "Diesel",
+      "driver": "Sanjay Patel",
+      "status": "In service",
+      "fuel": 28,
+      "mileage": 54600,
+      "location": "Service centre",
+      "lat": 12.9901,
+      "lng": 77.5525,
+      "speed": 0.0,
+      "gpsDeviceId": "GPS-SIM-1010",
+      "gpsSource": "SIMULATED_TELEMATICS",
+      "lastPingAt": "2026-11-25T08:15:00Z",
+      "service": "2026-11-29",
+      "color": "#f3f4f6"
+    },
+    {
+      "id": "VH-1009",
+      "name": "Isuzu D-Max S-Cab",
+      "plate": "KA 05 YZ 5074",
+      "type": "Pickup",
+      "capacity": "1,100 kg",
+      "fuelType": "Diesel",
+      "driver": "Farhan Ali",
+      "status": "Available",
+      "fuel": 90,
+      "mileage": 21950,
+      "location": "Banashankari, Bengaluru",
+      "lat": 12.9255,
+      "lng": 77.5468,
+      "speed": 0.0,
+      "gpsDeviceId": "GPS-SIM-1009",
+      "gpsSource": "SIMULATED_TELEMATICS",
+      "lastPingAt": "2026-11-25T09:00:00Z",
+      "service": "2027-01-08",
+      "color": "#fef9c3"
+    }
+  ],
+  "trips": [
+    {
+      "id": "TR-2084",
+      "from": "Whitefield",
+      "to": "Koramangala",
+      "driver": "Arjun Mehta",
+      "vehicle": "VH-1042",
+      "routeId": "RT-FAST-01",
+      "routeStrategy": "Fastest Route",
+      "distanceKm": 16.4,
+      "durationMin": 34,
+      "scheduledDeparture": "2026-11-25T09:30:00Z",
+      "eta": "10:42 AM",
+      "etaIso": "2026-11-25T10:42:00Z",
+      "status": "In transit",
+      "progress": 68,
+      "nextStop": "Marathahalli Bridge (5.2 km remaining)",
+      "waypoints": [
+        [
+          12.9698,
+          77.75
+        ],
+        [
+          12.9682,
+          77.7428
+        ],
+        [
+          12.9654,
+          77.7345
+        ],
+        [
+          12.9621,
+          77.7258
+        ],
+        [
+          12.9592,
+          77.7165
+        ],
+        [
+          12.9569,
+          77.7011
+        ],
+        [
+          12.9558,
+          77.6915
+        ],
+        [
+          12.9544,
+          77.6812
+        ],
+        [
+          12.9522,
+          77.671
+        ],
+        [
+          12.9488,
+          77.6604
+        ],
+        [
+          12.9445,
+          77.6498
+        ],
+        [
+          12.9408,
+          77.6412
+        ],
+        [
+          12.9378,
+          77.6328
+        ],
+        [
+          12.9352,
+          77.6245
+        ]
+      ]
+    },
+    {
+      "id": "TR-2083",
+      "from": "Peenya",
+      "to": "Indiranagar",
+      "driver": "Nisha Rao",
+      "vehicle": "VH-1019",
+      "routeId": "RT-TRAFFIC-02",
+      "routeStrategy": "Traffic-Avoidance Route",
+      "distanceKm": 19.2,
+      "durationMin": 42,
+      "scheduledDeparture": "2026-11-25T10:00:00Z",
+      "eta": "11:15 AM",
+      "etaIso": "2026-11-25T11:15:00Z",
+      "status": "In transit",
+      "progress": 42,
+      "nextStop": "Mekhri Circle (9.8 km remaining)",
+      "waypoints": [
+        [
+          13.0285,
+          77.5197
+        ],
+        [
+          13.0282,
+          77.5295
+        ],
+        [
+          13.0278,
+          77.5407
+        ],
+        [
+          13.0254,
+          77.5512
+        ],
+        [
+          13.0218,
+          77.5625
+        ],
+        [
+          13.0168,
+          77.5738
+        ],
+        [
+          13.0125,
+          77.585
+        ],
+        [
+          13.0068,
+          77.5945
+        ],
+        [
+          13.0012,
+          77.6032
+        ],
+        [
+          12.9955,
+          77.6124
+        ],
+        [
+          12.9895,
+          77.6225
+        ],
+        [
+          12.9838,
+          77.6318
+        ],
+        [
+          12.9784,
+          77.6408
+        ]
+      ]
+    },
+    {
+      "id": "TR-2081",
+      "from": "Jayanagar",
+      "to": "Electronic City",
+      "driver": "Ravi Kumar",
+      "vehicle": "VH-1031",
+      "routeId": "RT-SHORT-03",
+      "routeStrategy": "Shortest Route",
+      "distanceKm": 14.8,
+      "durationMin": 39,
+      "scheduledDeparture": "2026-11-25T09:00:00Z",
+      "eta": "10:28 AM",
+      "etaIso": "2026-11-25T10:28:00Z",
+      "status": "Delayed",
+      "progress": 81,
+      "nextStop": "Silk Board Junction (3.1 km remaining)",
+      "waypoints": [
+        [
+          12.925,
+          77.5838
+        ],
+        [
+          12.9235,
+          77.5932
+        ],
+        [
+          12.9212,
+          77.6035
+        ],
+        [
+          12.9192,
+          77.6138
+        ],
+        [
+          12.9177,
+          77.6238
+        ],
+        [
+          12.9085,
+          77.6285
+        ],
+        [
+          12.8982,
+          77.6334
+        ],
+        [
+          12.8875,
+          77.6388
+        ],
+        [
+          12.8764,
+          77.6442
+        ],
+        [
+          12.8655,
+          77.6496
+        ],
+        [
+          12.8552,
+          77.6548
+        ],
+        [
+          12.8452,
+          77.6602
+        ]
+      ]
+    },
+    {
+      "id": "TR-2079",
+      "from": "Hebbal",
+      "to": "MG Road",
+      "driver": "Priya Nair",
+      "vehicle": "VH-1038",
+      "routeId": "RT-ECO-04",
+      "routeStrategy": "Fuel-Efficient Route",
+      "distanceKm": 11.5,
+      "durationMin": 26,
+      "scheduledDeparture": "2026-11-25T08:00:00Z",
+      "eta": "08:36 AM",
+      "etaIso": "2026-11-25T08:36:00Z",
+      "actualArrival": "08:34 AM",
+      "status": "Delivered",
+      "progress": 100,
+      "nextStop": "Completed",
+      "waypoints": [
+        [
+          13.0358,
+          77.597
+        ],
+        [
+          13.0265,
+          77.5962
+        ],
+        [
+          13.0172,
+          77.5954
+        ],
+        [
+          13.0085,
+          77.5952
+        ],
+        [
+          12.9998,
+          77.5965
+        ],
+        [
+          12.9912,
+          77.5992
+        ],
+        [
+          12.9835,
+          77.6028
+        ],
+        [
+          12.9751,
+          77.6068
+        ]
+      ]
+    },
+    {
+      "id": "TR-2078",
+      "from": "Hebbal",
+      "to": "Whitefield",
+      "driver": "Vikram Shetty",
+      "vehicle": "VH-1018",
+      "routeId": "RT-FAST-05",
+      "routeStrategy": "Fastest Route",
+      "distanceKm": 21.4,
+      "durationMin": 45,
+      "scheduledDeparture": "2026-11-25T09:15:00Z",
+      "eta": "11:05 AM",
+      "etaIso": "2026-11-25T11:05:00Z",
+      "status": "In transit",
+      "progress": 55,
+      "nextStop": "KR Puram Hanging Bridge (8.5 km remaining)",
+      "waypoints": [
+        [
+          13.0358,
+          77.597
+        ],
+        [
+          13.0245,
+          77.638
+        ],
+        [
+          13.0012,
+          77.6953
+        ],
+        [
+          12.9698,
+          77.75
+        ]
+      ]
+    },
+    {
+      "id": "TR-2077",
+      "from": "Koramangala",
+      "to": "Electronic City",
+      "driver": "Suresh Babu",
+      "vehicle": "VH-1016",
+      "routeId": "RT-SHORT-06",
+      "routeStrategy": "Shortest Route",
+      "distanceKm": 12.1,
+      "durationMin": 31,
+      "scheduledDeparture": "2026-11-25T09:20:00Z",
+      "eta": "10:55 AM",
+      "etaIso": "2026-11-25T10:55:00Z",
+      "status": "In transit",
+      "progress": 62,
+      "nextStop": "Bommanahalli (4.6 km remaining)",
+      "waypoints": [
+        [
+          12.9352,
+          77.6245
+        ],
+        [
+          12.9177,
+          77.6238
+        ],
+        [
+          12.886,
+          77.641
+        ],
+        [
+          12.8452,
+          77.6602
+        ]
+      ]
+    },
+    {
+      "id": "TR-2076",
+      "from": "MG Road",
+      "to": "Jayanagar",
+      "driver": "Ananya Iyer",
+      "vehicle": "VH-1014",
+      "routeId": "RT-ECO-07",
+      "routeStrategy": "Fuel-Efficient Route",
+      "distanceKm": 8.4,
+      "durationMin": 22,
+      "scheduledDeparture": "2026-11-25T09:40:00Z",
+      "eta": "10:35 AM",
+      "etaIso": "2026-11-25T10:35:00Z",
+      "status": "In transit",
+      "progress": 74,
+      "nextStop": "Lalbagh South Gate (2.2 km remaining)",
+      "waypoints": [
+        [
+          12.9751,
+          77.6068
+        ],
+        [
+          12.958,
+          77.596
+        ],
+        [
+          12.941,
+          77.589
+        ],
+        [
+          12.925,
+          77.5838
+        ]
+      ]
+    },
+    {
+      "id": "TR-2075",
+      "from": "Marathahalli",
+      "to": "Yeshwanthpur",
+      "driver": "Rohan Kulkarni",
+      "vehicle": "VH-1013",
+      "routeId": "RT-TRAFFIC-08",
+      "routeStrategy": "Traffic-Avoidance Route",
+      "distanceKm": 23.6,
+      "durationMin": 51,
+      "scheduledDeparture": "2026-11-25T08:50:00Z",
+      "eta": "10:48 AM",
+      "etaIso": "2026-11-25T10:48:00Z",
+      "status": "Delayed",
+      "progress": 64,
+      "nextStop": "Hebbal Ring Road (+12 mins congestion)",
+      "waypoints": [
+        [
+          12.9569,
+          77.7011
+        ],
+        [
+          13.005,
+          77.662
+        ],
+        [
+          13.0358,
+          77.597
+        ],
+        [
+          13.0285,
+          77.5407
+        ]
+      ]
+    },
+    {
+      "id": "TR-2074",
+      "from": "KR Puram",
+      "to": "Indiranagar",
+      "driver": "Kavitha Menon",
+      "vehicle": "VH-1011",
+      "routeId": "RT-FAST-09",
+      "routeStrategy": "Fastest Route",
+      "distanceKm": 9.3,
+      "durationMin": 24,
+      "scheduledDeparture": "2026-11-25T09:45:00Z",
+      "eta": "10:45 AM",
+      "etaIso": "2026-11-25T10:45:00Z",
+      "status": "In transit",
+      "progress": 50,
+      "nextStop": "Benniganahalli Flyover (4.5 km remaining)",
+      "waypoints": [
+        [
+          13.0012,
+          77.6953
+        ],
+        [
+          12.9935,
+          77.674
+        ],
+        [
+          12.985,
+          77.656
+        ],
+        [
+          12.9784,
+          77.6408
+        ]
+      ]
+    },
+    {
+      "id": "TR-2073",
+      "from": "HSR Layout",
+      "to": "MG Road",
+      "driver": "Deepak Verma",
+      "vehicle": "VH-1015",
+      "routeId": "RT-ECO-10",
+      "routeStrategy": "Fuel-Efficient Route",
+      "distanceKm": 10.6,
+      "durationMin": 28,
+      "scheduledDeparture": "2026-11-25T09:35:00Z",
+      "eta": "10:39 AM",
+      "etaIso": "2026-11-25T10:39:00Z",
+      "status": "In transit",
+      "progress": 69,
+      "nextStop": "Richmond Circle (3.1 km remaining)",
+      "waypoints": [
+        [
+          12.9121,
+          77.6446
+        ],
+        [
+          12.9352,
+          77.6245
+        ],
+        [
+          12.956,
+          77.614
+        ],
+        [
+          12.9751,
+          77.6068
+        ]
+      ]
+    },
+    {
+      "id": "TR-2072",
+      "from": "Peenya",
+      "to": "Yeshwanthpur",
+      "driver": "Karthik Reddy",
+      "vehicle": "VH-1017",
+      "routeId": "RT-SHORT-11",
+      "routeStrategy": "Shortest Route",
+      "distanceKm": 4.9,
+      "durationMin": 14,
+      "scheduledDeparture": "2026-11-25T07:30:00Z",
+      "eta": "07:50 AM",
+      "etaIso": "2026-11-25T07:50:00Z",
+      "actualArrival": "07:48 AM",
+      "status": "Delivered",
+      "progress": 100,
+      "nextStop": "Completed",
+      "waypoints": [
+        [
+          13.0285,
+          77.5197
+        ],
+        [
+          13.0285,
+          77.53
+        ],
+        [
+          13.0285,
+          77.5407
+        ]
+      ]
+    },
+    {
+      "id": "TR-2071",
+      "from": "Jayanagar",
+      "to": "Banashankari",
+      "driver": "Deepak Verma",
+      "vehicle": "VH-1015",
+      "routeId": "RT-ECO-12",
+      "routeStrategy": "Fuel-Efficient Route",
+      "distanceKm": 5.2,
+      "durationMin": 15,
+      "scheduledDeparture": "2026-11-25T07:45:00Z",
+      "eta": "08:05 AM",
+      "etaIso": "2026-11-25T08:05:00Z",
+      "actualArrival": "08:04 AM",
+      "status": "Delivered",
+      "progress": 100,
+      "nextStop": "Completed",
+      "waypoints": [
+        [
+          12.925,
+          77.5838
+        ],
+        [
+          12.9252,
+          77.565
+        ],
+        [
+          12.9255,
+          77.5468
+        ]
+      ]
+    },
+    {
+      "id": "TR-2070",
+      "from": "Yelahanka",
+      "to": "Hebbal",
+      "driver": "Manoj Gowda",
+      "vehicle": "VH-1012",
+      "routeId": "RT-FAST-13",
+      "routeStrategy": "Fastest Route",
+      "distanceKm": 8.8,
+      "durationMin": 18,
+      "scheduledDeparture": "2026-11-25T08:10:00Z",
+      "eta": "08:30 AM",
+      "etaIso": "2026-11-25T08:30:00Z",
+      "actualArrival": "08:29 AM",
+      "status": "Delivered",
+      "progress": 100,
+      "nextStop": "Completed",
+      "waypoints": [
+        [
+          13.1007,
+          77.5963
+        ],
+        [
+          13.068,
+          77.5966
+        ],
+        [
+          13.0358,
+          77.597
+        ]
+      ]
+    },
+    {
+      "id": "TR-2069",
+      "from": "Banashankari",
+      "to": "Koramangala",
+      "driver": "Farhan Ali",
+      "vehicle": "VH-1009",
+      "routeId": "RT-TRAFFIC-14",
+      "routeStrategy": "Traffic-Avoidance Route",
+      "distanceKm": 10.2,
+      "durationMin": 26,
+      "scheduledDeparture": "2026-11-25T11:30:00Z",
+      "eta": "12:00 PM",
+      "etaIso": "2026-11-25T12:00:00Z",
+      "status": "Scheduled",
+      "progress": 0,
+      "nextStop": "Scheduled departure at 11:30 AM",
+      "waypoints": [
+        [
+          12.9255,
+          77.5468
+        ],
+        [
+          12.925,
+          77.5838
+        ],
+        [
+          12.9352,
+          77.6245
+        ]
+      ]
+    },
+    {
+      "id": "TR-2068",
+      "from": "Bommanahalli",
+      "to": "Whitefield",
+      "driver": "Manoj Gowda",
+      "vehicle": "VH-1012",
+      "routeId": "RT-FAST-15",
+      "routeStrategy": "Fastest Route",
+      "distanceKm": 18.7,
+      "durationMin": 40,
+      "scheduledDeparture": "2026-11-25T12:00:00Z",
+      "eta": "12:45 PM",
+      "etaIso": "2026-11-25T12:45:00Z",
+      "status": "Scheduled",
+      "progress": 0,
+      "nextStop": "Scheduled departure at 12:00 PM",
+      "waypoints": [
+        [
+          12.9081,
+          77.6238
+        ],
+        [
+          12.9569,
+          77.7011
+        ],
+        [
+          12.9698,
+          77.75
+        ]
+      ]
+    }
+  ],
+  "shipments": [
+    {
+      "id": "SHP-501",
+      "cargo": "Industrial Sensors & PLC Kits",
+      "weight": "420 kg",
+      "origin": "Whitefield",
+      "destination": "Koramangala",
+      "tripId": "TR-2084",
+      "vehicleId": "VH-1042",
+      "driverName": "Arjun Mehta",
+      "status": "In Transit",
+      "eta": "10:42 AM",
+      "estimatedArrival": "2026-11-25T10:42:00Z",
+      "actualArrival": null,
+      "delayMinutes": 0,
+      "history": [
+        {
+          "status": "Created",
+          "timestamp": "2026-11-25T08:15:00Z",
+          "note": "Shipment registered at Whitefield hub"
+        },
+        {
+          "status": "Assigned",
+          "timestamp": "2026-11-25T08:40:00Z",
+          "note": "Assigned to trip TR-2084 (VH-1042)"
+        },
+        {
+          "status": "In Transit",
+          "timestamp": "2026-11-25T09:30:00Z",
+          "note": "Departed origin via Fastest Route"
+        }
+      ]
+    },
+    {
+      "id": "SHP-502",
+      "cargo": "Cold-Chain Medical Supplies",
+      "weight": "310 kg",
+      "origin": "Jayanagar",
+      "destination": "Electronic City",
+      "tripId": "TR-2081",
+      "vehicleId": "VH-1031",
+      "driverName": "Ravi Kumar",
+      "status": "Delayed",
+      "eta": "10:28 AM",
+      "estimatedArrival": "2026-11-25T10:28:00Z",
+      "actualArrival": null,
+      "delayMinutes": 18,
+      "history": [
+        {
+          "status": "Created",
+          "timestamp": "2026-11-25T07:50:00Z",
+          "note": "Priority cold-chain manifest created"
+        },
+        {
+          "status": "Assigned",
+          "timestamp": "2026-11-25T08:10:00Z",
+          "note": "Assigned to trip TR-2081 (VH-1031)"
+        },
+        {
+          "status": "In Transit",
+          "timestamp": "2026-11-25T09:00:00Z",
+          "note": "Vehicle departed Jayanagar depot"
+        },
+        {
+          "status": "Delayed",
+          "timestamp": "2026-11-25T09:48:00Z",
+          "note": "Heavy congestion near Silk Board (+18 mins)"
+        }
+      ]
+    },
+    {
+      "id": "SHP-503",
+      "cargo": "Retail Electronics Pallets",
+      "weight": "580 kg",
+      "origin": "Peenya",
+      "destination": "Indiranagar",
+      "tripId": "TR-2083",
+      "vehicleId": "VH-1019",
+      "driverName": "Nisha Rao",
+      "status": "In Transit",
+      "eta": "11:15 AM",
+      "estimatedArrival": "2026-11-25T11:15:00Z",
+      "actualArrival": null,
+      "delayMinutes": 0,
+      "history": [
+        {
+          "status": "Created",
+          "timestamp": "2026-11-25T08:50:00Z",
+          "note": "Shipment logged in dispatch desk"
+        },
+        {
+          "status": "Assigned",
+          "timestamp": "2026-11-25T09:20:00Z",
+          "note": "Assigned to trip TR-2083 (VH-1019)"
+        },
+        {
+          "status": "In Transit",
+          "timestamp": "2026-11-25T10:00:00Z",
+          "note": "Active on Traffic-Avoidance corridor"
+        }
+      ]
+    },
+    {
+      "id": "SHP-504",
+      "cargo": "Automotive Spare Assemblies",
+      "weight": "490 kg",
+      "origin": "Hebbal",
+      "destination": "MG Road",
+      "tripId": "TR-2079",
+      "vehicleId": "VH-1038",
+      "driverName": "Priya Nair",
+      "status": "Delivered",
+      "eta": "08:36 AM",
+      "estimatedArrival": "2026-11-25T08:36:00Z",
+      "actualArrival": "2026-11-25T08:34:00Z",
+      "delayMinutes": 0,
+      "history": [
+        {
+          "status": "Created",
+          "timestamp": "2026-11-25T07:10:00Z",
+          "note": "Manifest verified"
+        },
+        {
+          "status": "Assigned",
+          "timestamp": "2026-11-25T07:30:00Z",
+          "note": "Assigned to trip TR-2079 (VH-1038)"
+        },
+        {
+          "status": "In Transit",
+          "timestamp": "2026-11-25T08:00:00Z",
+          "note": "En route via Fuel-Efficient Route"
+        },
+        {
+          "status": "Delivered",
+          "timestamp": "2026-11-25T08:34:00Z",
+          "note": "Delivered 2 mins ahead of ETA"
+        }
+      ]
+    },
+    {
+      "id": "SHP-505",
+      "cargo": "Solar Inverter Units (12 Boxes)",
+      "weight": "650 kg",
+      "origin": "Whitefield",
+      "destination": "Yeshwanthpur",
+      "tripId": null,
+      "vehicleId": null,
+      "driverName": "Unassigned",
+      "status": "Created",
+      "eta": "Pending assignment",
+      "estimatedArrival": null,
+      "actualArrival": null,
+      "delayMinutes": 0,
+      "history": [
+        {
+          "status": "Created",
+          "timestamp": "2026-11-25T09:15:00Z",
+          "note": "Awaiting trip scheduling and vehicle assignment"
+        }
+      ]
+    },
+    {
+      "id": "SHP-506",
+      "cargo": "CNC Precision Bearings",
+      "weight": "890 kg",
+      "origin": "Hebbal",
+      "destination": "Whitefield",
+      "tripId": "TR-2078",
+      "vehicleId": "VH-1018",
+      "driverName": "Vikram Shetty",
+      "status": "In Transit",
+      "eta": "11:05 AM",
+      "estimatedArrival": "2026-11-25T11:05:00Z",
+      "actualArrival": null,
+      "delayMinutes": 0,
+      "history": [
+        {
+          "status": "In Transit",
+          "timestamp": "2026-11-25T09:15:00Z",
+          "note": "En route via Outer Ring Road"
+        }
+      ]
+    },
+    {
+      "id": "SHP-507",
+      "cargo": "Diagnostic Lab Reagents",
+      "weight": "240 kg",
+      "origin": "Koramangala",
+      "destination": "Electronic City",
+      "tripId": "TR-2077",
+      "vehicleId": "VH-1016",
+      "driverName": "Suresh Babu",
+      "status": "In Transit",
+      "eta": "10:55 AM",
+      "estimatedArrival": "2026-11-25T10:55:00Z",
+      "actualArrival": null,
+      "delayMinutes": 0,
+      "history": [
+        {
+          "status": "In Transit",
+          "timestamp": "2026-11-25T09:20:00Z",
+          "note": "Temperature-controlled cargo active"
+        }
+      ]
+    },
+    {
+      "id": "SHP-508",
+      "cargo": "Organic Grocery Crates",
+      "weight": "380 kg",
+      "origin": "MG Road",
+      "destination": "Jayanagar",
+      "tripId": "TR-2076",
+      "vehicleId": "VH-1014",
+      "driverName": "Ananya Iyer",
+      "status": "In Transit",
+      "eta": "10:35 AM",
+      "estimatedArrival": "2026-11-25T10:35:00Z",
+      "actualArrival": null,
+      "delayMinutes": 0,
+      "history": [
+        {
+          "status": "In Transit",
+          "timestamp": "2026-11-25T09:40:00Z",
+          "note": "Eco route dispatch"
+        }
+      ]
+    },
+    {
+      "id": "SHP-509",
+      "cargo": "EV Battery Modules",
+      "weight": "1,150 kg",
+      "origin": "Marathahalli",
+      "destination": "Yeshwanthpur",
+      "tripId": "TR-2075",
+      "vehicleId": "VH-1013",
+      "driverName": "Rohan Kulkarni",
+      "status": "Delayed",
+      "eta": "10:48 AM",
+      "estimatedArrival": "2026-11-25T10:36:00Z",
+      "actualArrival": null,
+      "delayMinutes": 12,
+      "history": [
+        {
+          "status": "Delayed",
+          "timestamp": "2026-11-25T09:50:00Z",
+          "note": "Hebbal junction slowdown (+12 mins)"
+        }
+      ]
+    },
+    {
+      "id": "SHP-510",
+      "cargo": "Telecom Fiber Reels",
+      "weight": "720 kg",
+      "origin": "KR Puram",
+      "destination": "Indiranagar",
+      "tripId": "TR-2074",
+      "vehicleId": "VH-1011",
+      "driverName": "Kavitha Menon",
+      "status": "In Transit",
+      "eta": "10:45 AM",
+      "estimatedArrival": "2026-11-25T10:45:00Z",
+      "actualArrival": null,
+      "delayMinutes": 0,
+      "history": [
+        {
+          "status": "In Transit",
+          "timestamp": "2026-11-25T09:45:00Z",
+          "note": "Departed KR Puram yard"
+        }
+      ]
+    },
+    {
+      "id": "SHP-511",
+      "cargo": "E-Commerce Parcel Bags",
+      "weight": "295 kg",
+      "origin": "HSR Layout",
+      "destination": "MG Road",
+      "tripId": "TR-2073",
+      "vehicleId": "VH-1015",
+      "driverName": "Deepak Verma",
+      "status": "In Transit",
+      "eta": "10:39 AM",
+      "estimatedArrival": "2026-11-25T10:39:00Z",
+      "actualArrival": null,
+      "delayMinutes": 0,
+      "history": [
+        {
+          "status": "In Transit",
+          "timestamp": "2026-11-25T09:35:00Z",
+          "note": "CNG zero-smoke city courier"
+        }
+      ]
+    },
+    {
+      "id": "SHP-512",
+      "cargo": "Heavy Switchgear Cabinets",
+      "weight": "1,620 kg",
+      "origin": "Peenya",
+      "destination": "Yeshwanthpur",
+      "tripId": "TR-2072",
+      "vehicleId": "VH-1017",
+      "driverName": "Karthik Reddy",
+      "status": "Delivered",
+      "eta": "07:50 AM",
+      "estimatedArrival": "2026-11-25T07:50:00Z",
+      "actualArrival": "2026-11-25T07:48:00Z",
+      "delayMinutes": 0,
+      "history": [
+        {
+          "status": "Delivered",
+          "timestamp": "2026-11-25T07:48:00Z",
+          "note": "Signed off at Yeshwanthpur dock"
+        }
+      ]
+    },
+    {
+      "id": "SHP-513",
+      "cargo": "Bakery Cold Dough Pallets",
+      "weight": "410 kg",
+      "origin": "Jayanagar",
+      "destination": "Banashankari",
+      "tripId": "TR-2071",
+      "vehicleId": "VH-1015",
+      "driverName": "Deepak Verma",
+      "status": "Delivered",
+      "eta": "08:05 AM",
+      "estimatedArrival": "2026-11-25T08:05:00Z",
+      "actualArrival": "2026-11-25T08:04:00Z",
+      "delayMinutes": 0,
+      "history": [
+        {
+          "status": "Delivered",
+          "timestamp": "2026-11-25T08:04:00Z",
+          "note": "Delivered on schedule"
+        }
+      ]
+    },
+    {
+      "id": "SHP-514",
+      "cargo": "Server Rack Hardware",
+      "weight": "1,340 kg",
+      "origin": "Banashankari",
+      "destination": "Koramangala",
+      "tripId": "TR-2069",
+      "vehicleId": "VH-1009",
+      "driverName": "Farhan Ali",
+      "status": "Assigned",
+      "eta": "12:00 PM",
+      "estimatedArrival": "2026-11-25T12:00:00Z",
+      "actualArrival": null,
+      "delayMinutes": 0,
+      "history": [
+        {
+          "status": "Assigned",
+          "timestamp": "2026-11-25T09:05:00Z",
+          "note": "Assigned to trip TR-2069"
+        }
+      ]
+    },
+    {
+      "id": "SHP-515",
+      "cargo": "Packaging Roll Stock",
+      "weight": "2,100 kg",
+      "origin": "Bommanahalli",
+      "destination": "Whitefield",
+      "tripId": "TR-2068",
+      "vehicleId": "VH-1012",
+      "driverName": "Manoj Gowda",
+      "status": "Assigned",
+      "eta": "12:45 PM",
+      "estimatedArrival": "2026-11-25T12:45:00Z",
+      "actualArrival": null,
+      "delayMinutes": 0,
+      "history": [
+        {
+          "status": "Assigned",
+          "timestamp": "2026-11-25T09:10:00Z",
+          "note": "Assigned to trip TR-2068"
+        }
+      ]
+    }
+  ],
+  "locationPings": [
+    {
+      "id": "PING-9001",
+      "vehicleId": "VH-1042",
+      "deviceId": "GPS-SIM-1042",
+      "lat": 12.9698,
+      "lng": 77.75,
+      "speed": 48.5,
+      "heading": 245,
+      "source": "SIMULATED_TELEMATICS",
+      "timestamp": "2026-11-25T09:10:00Z"
+    },
+    {
+      "id": "PING-9002",
+      "vehicleId": "VH-1031",
+      "deviceId": "GPS-SIM-1031",
+      "lat": 12.8452,
+      "lng": 77.6602,
+      "speed": 34.0,
+      "heading": 150,
+      "source": "SIMULATED_TELEMATICS",
+      "timestamp": "2026-11-25T09:12:00Z"
+    },
+    {
+      "id": "PING-9003",
+      "vehicleId": "VH-1019",
+      "deviceId": "GPS-SIM-1019",
+      "lat": 12.9784,
+      "lng": 77.6408,
+      "speed": 41.2,
+      "heading": 110,
+      "source": "SIMULATED_TELEMATICS",
+      "timestamp": "2026-11-25T09:11:00Z"
+    },
+    {
+      "id": "PING-9004",
+      "vehicleId": "VH-1038",
+      "deviceId": "GPS-SIM-1038",
+      "lat": 13.0285,
+      "lng": 77.5407,
+      "speed": 0.0,
+      "heading": 90,
+      "source": "SIMULATED_TELEMATICS",
+      "timestamp": "2026-11-25T09:05:00Z"
+    },
+    {
+      "id": "PING-9005",
+      "vehicleId": "VH-1026",
+      "deviceId": "GPS-SIM-1026",
+      "lat": 12.9611,
+      "lng": 77.6387,
+      "speed": 0.0,
+      "heading": 0,
+      "source": "SIMULATED_TELEMATICS",
+      "timestamp": "2026-11-25T08:30:00Z"
+    },
+    {
+      "id": "PING-9006",
+      "vehicleId": "VH-1018",
+      "deviceId": "GPS-SIM-1018",
+      "lat": 13.0358,
+      "lng": 77.597,
+      "speed": 52.0,
+      "heading": 120,
+      "source": "SIMULATED_TELEMATICS",
+      "timestamp": "2026-11-25T09:14:00Z"
+    },
+    {
+      "id": "PING-9007",
+      "vehicleId": "VH-1017",
+      "deviceId": "GPS-SIM-1017",
+      "lat": 13.0285,
+      "lng": 77.5197,
+      "speed": 0.0,
+      "heading": 85,
+      "source": "SIMULATED_TELEMATICS",
+      "timestamp": "2026-11-25T09:02:00Z"
+    },
+    {
+      "id": "PING-9008",
+      "vehicleId": "VH-1016",
+      "deviceId": "GPS-SIM-1016",
+      "lat": 12.9352,
+      "lng": 77.6245,
+      "speed": 38.4,
+      "heading": 165,
+      "source": "SIMULATED_TELEMATICS",
+      "timestamp": "2026-11-25T09:13:00Z"
+    },
+    {
+      "id": "PING-9009",
+      "vehicleId": "VH-1015",
+      "deviceId": "GPS-SIM-1015",
+      "lat": 12.925,
+      "lng": 77.5838,
+      "speed": 0.0,
+      "heading": 270,
+      "source": "SIMULATED_TELEMATICS",
+      "timestamp": "2026-11-25T08:55:00Z"
+    },
+    {
+      "id": "PING-9010",
+      "vehicleId": "VH-1014",
+      "deviceId": "GPS-SIM-1014",
+      "lat": 12.9751,
+      "lng": 77.6068,
+      "speed": 29.5,
+      "heading": 205,
+      "source": "SIMULATED_TELEMATICS",
+      "timestamp": "2026-11-25T09:15:00Z"
+    },
+    {
+      "id": "PING-9011",
+      "vehicleId": "VH-1013",
+      "deviceId": "GPS-SIM-1013",
+      "lat": 12.9569,
+      "lng": 77.7011,
+      "speed": 44.0,
+      "heading": 310,
+      "source": "SIMULATED_TELEMATICS",
+      "timestamp": "2026-11-25T09:16:00Z"
+    },
+    {
+      "id": "PING-9012",
+      "vehicleId": "VH-1012",
+      "deviceId": "GPS-SIM-1012",
+      "lat": 13.1007,
+      "lng": 77.5963,
+      "speed": 0.0,
+      "heading": 180,
+      "source": "SIMULATED_TELEMATICS",
+      "timestamp": "2026-11-25T08:50:00Z"
+    },
+    {
+      "id": "PING-9013",
+      "vehicleId": "VH-1011",
+      "deviceId": "GPS-SIM-1011",
+      "lat": 13.0012,
+      "lng": 77.6953,
+      "speed": 46.8,
+      "heading": 245,
+      "source": "SIMULATED_TELEMATICS",
+      "timestamp": "2026-11-25T09:17:00Z"
+    },
+    {
+      "id": "PING-9014",
+      "vehicleId": "VH-1010",
+      "deviceId": "GPS-SIM-1010",
+      "lat": 12.9901,
+      "lng": 77.5525,
+      "speed": 0.0,
+      "heading": 335,
+      "source": "SIMULATED_TELEMATICS",
+      "timestamp": "2026-11-25T08:15:00Z"
+    },
+    {
+      "id": "PING-9015",
+      "vehicleId": "VH-1009",
+      "deviceId": "GPS-SIM-1009",
+      "lat": 12.9255,
+      "lng": 77.5468,
+      "speed": 0.0,
+      "heading": 45,
+      "source": "SIMULATED_TELEMATICS",
+      "timestamp": "2026-11-25T09:00:00Z"
+    }
+  ],
+  "drivers": [
+    {
+      "id": "DR-204",
+      "name": "Arjun Mehta",
+      "phone": "+91 98450 11234",
+      "email": "arjun.mehta@northstarfleet.in",
+      "address": "Whitefield, Bengaluru",
+      "emergencyContact": "+91 98450 99811",
+      "joinedOn": "Jan 15, 2024",
+      "license": "KA05201800421",
+      "licenseType": "Commercial (HMV)",
+      "licenseIssueDate": "Jan 10, 2022",
+      "licenseExpiryDate": "Jan 10, 2029",
+      "licenseDocument": "KA05201800421_HMV.pdf",
+      "documentVerified": true,
+      "accountActive": true,
+      "vehicle": "VH-1042",
+      "status": "On Trip",
+      "completedTrips": 42,
+      "successfulDeliveries": 39,
+      "delayedDeliveries": 3,
+      "onTimeRate": 93,
+      "totalDistanceKm": 12450,
+      "currentLocation": "Near Marathahalli, Bengaluru",
+      "speed": 48.5,
+      "nextStop": "Koramangala Hub",
+      "eta": "10:42 AM"
+    },
+    {
+      "id": "DR-187",
+      "name": "Priya Nair",
+      "phone": "+91 98450 22561",
+      "email": "priya.nair@northstarfleet.in",
+      "address": "Yeshwanthpur, Bengaluru",
+      "emergencyContact": "+91 98450 88210",
+      "joinedOn": "Mar 08, 2024",
+      "license": "KA03201700816",
+      "licenseType": "Light Commercial (LMV-TR)",
+      "licenseIssueDate": "May 14, 2021",
+      "licenseExpiryDate": "May 14, 2028",
+      "licenseDocument": "KA03201700816_LMV.pdf",
+      "documentVerified": true,
+      "accountActive": true,
+      "vehicle": "VH-1038",
+      "status": "Available",
+      "completedTrips": 56,
+      "successfulDeliveries": 54,
+      "delayedDeliveries": 2,
+      "onTimeRate": 96,
+      "totalDistanceKm": 15820,
+      "currentLocation": "Yeshwanthpur Depot, Bengaluru",
+      "speed": 0,
+      "nextStop": "Awaiting dispatch",
+      "eta": "\u2014"
+    },
+    {
+      "id": "DR-165",
+      "name": "Ravi Kumar",
+      "phone": "+91 98450 30872",
+      "email": "ravi.kumar@northstarfleet.in",
+      "address": "Jayanagar, Bengaluru",
+      "emergencyContact": "+91 98450 77341",
+      "joinedOn": "Nov 20, 2023",
+      "license": "KA04201900593",
+      "licenseType": "Commercial (HMV)",
+      "licenseIssueDate": "Aug 22, 2020",
+      "licenseExpiryDate": "Aug 22, 2027",
+      "licenseDocument": "KA04201900593_HMV.pdf",
+      "documentVerified": true,
+      "accountActive": true,
+      "vehicle": "VH-1031",
+      "status": "On Trip",
+      "completedTrips": 64,
+      "successfulDeliveries": 58,
+      "delayedDeliveries": 6,
+      "onTimeRate": 91,
+      "totalDistanceKm": 19340,
+      "currentLocation": "Near Silk Board, Bengaluru",
+      "speed": 34.0,
+      "nextStop": "Electronic City Phase 1",
+      "eta": "10:28 AM"
+    },
+    {
+      "id": "DR-142",
+      "name": "Nisha Rao",
+      "phone": "+91 98450 44109",
+      "email": "nisha.rao@northstarfleet.in",
+      "address": "Indiranagar, Bengaluru",
+      "emergencyContact": "+91 98450 66219",
+      "joinedOn": "Jun 12, 2024",
+      "license": "KA03202000218",
+      "licenseType": "Light Commercial (LMV-TR)",
+      "licenseIssueDate": "Feb 02, 2022",
+      "licenseExpiryDate": "Feb 02, 2029",
+      "licenseDocument": "KA03202000218_LMV.pdf",
+      "documentVerified": false,
+      "accountActive": true,
+      "vehicle": "VH-1019",
+      "status": "At Stop",
+      "completedTrips": 31,
+      "successfulDeliveries": 30,
+      "delayedDeliveries": 1,
+      "onTimeRate": 97,
+      "totalDistanceKm": 8910,
+      "currentLocation": "Indiranagar 100ft Rd, Bengaluru",
+      "speed": 41.2,
+      "nextStop": "Indiranagar Drop Hub",
+      "eta": "11:15 AM"
+    },
+    {
+      "id": "DR-138",
+      "name": "Vikram Shetty",
+      "phone": "+91 98450 51023",
+      "email": "vikram.shetty@northstarfleet.in",
+      "address": "Hebbal, Bengaluru",
+      "emergencyContact": "+91 98450 51099",
+      "joinedOn": "Feb 14, 2024",
+      "license": "KA04201900811",
+      "licenseType": "Commercial (HMV)",
+      "licenseIssueDate": "Mar 12, 2021",
+      "licenseExpiryDate": "Mar 12, 2028",
+      "licenseDocument": "KA04201900811_HMV.pdf",
+      "documentVerified": true,
+      "accountActive": true,
+      "vehicle": "VH-1018",
+      "status": "On Trip",
+      "completedTrips": 48,
+      "successfulDeliveries": 45,
+      "delayedDeliveries": 3,
+      "onTimeRate": 94,
+      "totalDistanceKm": 14120,
+      "currentLocation": "KR Puram Flyover, Bengaluru",
+      "speed": 52.0,
+      "nextStop": "Whitefield Hub",
+      "eta": "11:05 AM"
+    },
+    {
+      "id": "DR-135",
+      "name": "Karthik Reddy",
+      "phone": "+91 98450 61240",
+      "email": "karthik.reddy@northstarfleet.in",
+      "address": "Peenya, Bengaluru",
+      "emergencyContact": "+91 98450 61299",
+      "joinedOn": "Jan 05, 2023",
+      "license": "KA02201700394",
+      "licenseType": "Heavy Transport (HTV)",
+      "licenseIssueDate": "Jan 18, 2020",
+      "licenseExpiryDate": "Jan 18, 2027",
+      "licenseDocument": "KA02201700394_HTV.pdf",
+      "documentVerified": true,
+      "accountActive": true,
+      "vehicle": "VH-1017",
+      "status": "Available",
+      "completedTrips": 78,
+      "successfulDeliveries": 75,
+      "delayedDeliveries": 3,
+      "onTimeRate": 96,
+      "totalDistanceKm": 24800,
+      "currentLocation": "Peenya Depot, Bengaluru",
+      "speed": 0,
+      "nextStop": "Awaiting dispatch",
+      "eta": "\u2014"
+    },
+    {
+      "id": "DR-131",
+      "name": "Suresh Babu",
+      "phone": "+91 98450 72318",
+      "email": "suresh.babu@northstarfleet.in",
+      "address": "Koramangala, Bengaluru",
+      "emergencyContact": "+91 98450 72388",
+      "joinedOn": "Apr 19, 2024",
+      "license": "KA05201900745",
+      "licenseType": "Commercial (HMV)",
+      "licenseIssueDate": "Jun 11, 2021",
+      "licenseExpiryDate": "Jun 11, 2028",
+      "licenseDocument": "KA05201900745_HMV.pdf",
+      "documentVerified": true,
+      "accountActive": true,
+      "vehicle": "VH-1016",
+      "status": "On Trip",
+      "completedTrips": 39,
+      "successfulDeliveries": 36,
+      "delayedDeliveries": 3,
+      "onTimeRate": 92,
+      "totalDistanceKm": 11640,
+      "currentLocation": "Bommanahalli, Bengaluru",
+      "speed": 38.4,
+      "nextStop": "Electronic City",
+      "eta": "10:55 AM"
+    },
+    {
+      "id": "DR-129",
+      "name": "Deepak Verma",
+      "phone": "+91 98450 83412",
+      "email": "deepak.verma@northstarfleet.in",
+      "address": "Jayanagar, Bengaluru",
+      "emergencyContact": "+91 98450 83490",
+      "joinedOn": "Aug 01, 2024",
+      "license": "KA05202100112",
+      "licenseType": "Light Commercial (LMV-TR)",
+      "licenseIssueDate": "Sep 05, 2022",
+      "licenseExpiryDate": "Sep 05, 2029",
+      "licenseDocument": "KA05202100112_LMV.pdf",
+      "documentVerified": true,
+      "accountActive": true,
+      "vehicle": "VH-1015",
+      "status": "Available",
+      "completedTrips": 27,
+      "successfulDeliveries": 26,
+      "delayedDeliveries": 1,
+      "onTimeRate": 96,
+      "totalDistanceKm": 6420,
+      "currentLocation": "Jayanagar Hub, Bengaluru",
+      "speed": 0,
+      "nextStop": "Awaiting dispatch",
+      "eta": "\u2014"
+    },
+    {
+      "id": "DR-126",
+      "name": "Ananya Iyer",
+      "phone": "+91 98450 94520",
+      "email": "ananya.iyer@northstarfleet.in",
+      "address": "MG Road, Bengaluru",
+      "emergencyContact": "+91 98450 94599",
+      "joinedOn": "May 11, 2024",
+      "license": "KA01202000631",
+      "licenseType": "Light Commercial (LMV-TR)",
+      "licenseIssueDate": "Jul 19, 2022",
+      "licenseExpiryDate": "Jul 19, 2029",
+      "licenseDocument": "KA01202000631_LMV.pdf",
+      "documentVerified": true,
+      "accountActive": true,
+      "vehicle": "VH-1014",
+      "status": "On Trip",
+      "completedTrips": 35,
+      "successfulDeliveries": 34,
+      "delayedDeliveries": 1,
+      "onTimeRate": 97,
+      "totalDistanceKm": 9210,
+      "currentLocation": "Lalbagh Rd, Bengaluru",
+      "speed": 29.5,
+      "nextStop": "Jayanagar 4th Block",
+      "eta": "10:35 AM"
+    },
+    {
+      "id": "DR-124",
+      "name": "Rohan Kulkarni",
+      "phone": "+91 98451 10293",
+      "email": "rohan.kulkarni@northstarfleet.in",
+      "address": "Marathahalli, Bengaluru",
+      "emergencyContact": "+91 98451 10200",
+      "joinedOn": "Sep 09, 2024",
+      "license": "KA03202100487",
+      "licenseType": "Commercial (HMV)",
+      "licenseIssueDate": "Nov 10, 2022",
+      "licenseExpiryDate": "Nov 10, 2029",
+      "licenseDocument": "KA03202100487_HMV.pdf",
+      "documentVerified": true,
+      "accountActive": true,
+      "vehicle": "VH-1013",
+      "status": "On Trip",
+      "completedTrips": 22,
+      "successfulDeliveries": 20,
+      "delayedDeliveries": 2,
+      "onTimeRate": 91,
+      "totalDistanceKm": 5840,
+      "currentLocation": "Hebbal Ring Rd, Bengaluru",
+      "speed": 44.0,
+      "nextStop": "Yeshwanthpur Depot",
+      "eta": "10:48 AM"
+    },
+    {
+      "id": "DR-121",
+      "name": "Manoj Gowda",
+      "phone": "+91 98451 21384",
+      "email": "manoj.gowda@northstarfleet.in",
+      "address": "Yelahanka, Bengaluru",
+      "emergencyContact": "+91 98451 21300",
+      "joinedOn": "Feb 28, 2023",
+      "license": "KA50201800952",
+      "licenseType": "Heavy Transport (HTV)",
+      "licenseIssueDate": "Apr 04, 2020",
+      "licenseExpiryDate": "Apr 04, 2027",
+      "licenseDocument": "KA50201800952_HTV.pdf",
+      "documentVerified": true,
+      "accountActive": true,
+      "vehicle": "VH-1012",
+      "status": "Available",
+      "completedTrips": 61,
+      "successfulDeliveries": 59,
+      "delayedDeliveries": 2,
+      "onTimeRate": 97,
+      "totalDistanceKm": 18290,
+      "currentLocation": "Yelahanka Hub, Bengaluru",
+      "speed": 0,
+      "nextStop": "Awaiting dispatch",
+      "eta": "\u2014"
+    },
+    {
+      "id": "DR-119",
+      "name": "Kavitha Menon",
+      "phone": "+91 98451 32475",
+      "email": "kavitha.menon@northstarfleet.in",
+      "address": "KR Puram, Bengaluru",
+      "emergencyContact": "+91 98451 32400",
+      "joinedOn": "Jul 17, 2024",
+      "license": "KA53201900128",
+      "licenseType": "Light Commercial (LMV-TR)",
+      "licenseIssueDate": "Aug 14, 2021",
+      "licenseExpiryDate": "Aug 14, 2028",
+      "licenseDocument": "KA53201900128_LMV.pdf",
+      "documentVerified": true,
+      "accountActive": true,
+      "vehicle": "VH-1011",
+      "status": "On Trip",
+      "completedTrips": 29,
+      "successfulDeliveries": 28,
+      "delayedDeliveries": 1,
+      "onTimeRate": 97,
+      "totalDistanceKm": 7980,
+      "currentLocation": "Benniganahalli, Bengaluru",
+      "speed": 46.8,
+      "nextStop": "Indiranagar",
+      "eta": "10:45 AM"
+    },
+    {
+      "id": "DR-118",
+      "name": "Sanjay Patel",
+      "phone": "+91 98451 43566",
+      "email": "sanjay.patel@northstarfleet.in",
+      "address": "Rajajinagar, Bengaluru",
+      "emergencyContact": "+91 98451 43500",
+      "joinedOn": "Oct 03, 2023",
+      "license": "KA02201800776",
+      "licenseType": "Commercial (HMV)",
+      "licenseIssueDate": "Oct 12, 2020",
+      "licenseExpiryDate": "Oct 12, 2027",
+      "licenseDocument": "KA02201800776_HMV.pdf",
+      "documentVerified": false,
+      "accountActive": true,
+      "vehicle": "VH-1010",
+      "status": "Off Duty",
+      "completedTrips": 44,
+      "successfulDeliveries": 40,
+      "delayedDeliveries": 4,
+      "onTimeRate": 91,
+      "totalDistanceKm": 13500,
+      "currentLocation": "Service Centre, Bengaluru",
+      "speed": 0,
+      "nextStop": "Vehicle in maintenance",
+      "eta": "\u2014"
+    },
+    {
+      "id": "DR-117",
+      "name": "Farhan Ali",
+      "phone": "+91 98451 54657",
+      "email": "farhan.ali@northstarfleet.in",
+      "address": "Banashankari, Bengaluru",
+      "emergencyContact": "+91 98451 54600",
+      "joinedOn": "Dec 12, 2023",
+      "license": "KA05202000334",
+      "licenseType": "Light Commercial (LMV-TR)",
+      "licenseIssueDate": "Jan 25, 2022",
+      "licenseExpiryDate": "Jan 25, 2029",
+      "licenseDocument": "KA05202000334_LMV.pdf",
+      "documentVerified": true,
+      "accountActive": true,
+      "vehicle": "VH-1009",
+      "status": "Available",
+      "completedTrips": 38,
+      "successfulDeliveries": 37,
+      "delayedDeliveries": 1,
+      "onTimeRate": 97,
+      "totalDistanceKm": 10240,
+      "currentLocation": "Banashankari Hub, Bengaluru",
+      "speed": 0,
+      "nextStop": "Scheduled 11:30 AM",
+      "eta": "12:00 PM"
+    },
+    {
+      "id": "DR-116",
+      "name": "Meera Krishnan",
+      "phone": "+91 98451 65748",
+      "email": "meera.krishnan@northstarfleet.in",
+      "address": "HSR Layout, Bengaluru",
+      "emergencyContact": "+91 98451 65700",
+      "joinedOn": "Aug 22, 2024",
+      "license": "KA01202100889",
+      "licenseType": "Light Commercial (LMV-TR)",
+      "licenseIssueDate": "Dec 03, 2022",
+      "licenseExpiryDate": "Dec 03, 2029",
+      "licenseDocument": "KA01202100889_LMV.pdf",
+      "documentVerified": true,
+      "accountActive": true,
+      "vehicle": "Unassigned",
+      "status": "Available",
+      "completedTrips": 19,
+      "successfulDeliveries": 19,
+      "delayedDeliveries": 0,
+      "onTimeRate": 100,
+      "totalDistanceKm": 4120,
+      "currentLocation": "HSR Layout Depot, Bengaluru",
+      "speed": 0,
+      "nextStop": "Standby relief driver",
+      "eta": "\u2014"
+    },
+    {
+      "id": "DR-0305",
+      "name": "Balaji Ajay G",
+      "avatar": "",
+      "phone": "",
+      "email": "rrr@gmail.com",
+      "address": "Bengaluru, Karnataka",
+      "emergencyContact": "",
+      "joinedOn": "Dec 06, 2026",
+      "license": "Pending",
+      "licenseType": "Commercial (LMV-TR)",
+      "licenseIssueDate": "\u2014",
+      "licenseExpiryDate": "2028-12-31",
+      "licenseDocument": "Pending upload",
+      "documentVerified": false,
+      "accountActive": true,
+      "vehicle": "Unassigned",
+      "status": "Available",
+      "completedTrips": 0,
+      "successfulDeliveries": 0,
+      "delayedDeliveries": 0,
+      "onTimeRate": 100,
+      "totalDistanceKm": 0,
+      "currentLocation": "Depot, Bengaluru",
+      "speed": 0,
+      "nextStop": "Awaiting assignment",
+      "eta": "\u2014"
+    }
+  ],
+  "maintenance": [
+    {
+      "id": "WO-083",
+      "vehicle": "VH-1026",
+      "name": "Mahindra Bolero Pik-Up",
+      "service": "Brake inspection",
+      "due": "2026-11-28",
+      "status": "Scheduled",
+      "vehiclePlate": "KA 04 CD 7715",
+      "category": "Brake inspection",
+      "description": "Brake inspection",
+      "scheduledDate": "2026-11-28",
+      "serviceCentre": "Bengaluru Fleet Service Hub",
+      "estimatedCost": 3500.0,
+      "actualCost": 0.0,
+      "replacementParts": "",
+      "completedDate": null
+    },
+    {
+      "id": "WO-081",
+      "vehicle": "VH-1031",
+      "name": "Ashok Leyland Dost",
+      "service": "Oil and filter change",
+      "due": "2026-12-02",
+      "status": "Scheduled",
+      "vehiclePlate": "KA 51 MC 9012",
+      "category": "Oil and filter change",
+      "description": "Oil and filter change",
+      "scheduledDate": "2026-12-02",
+      "serviceCentre": "Bengaluru Fleet Service Hub",
+      "estimatedCost": 3500.0,
+      "actualCost": 0.0,
+      "replacementParts": "",
+      "completedDate": null
+    },
+    {
+      "id": "WO-076",
+      "vehicle": "VH-1038",
+      "name": "Tata Ace Gold",
+      "service": "Tyre rotation",
+      "due": "2026-12-10",
+      "status": "Scheduled",
+      "vehiclePlate": "KA 05 AB 2207",
+      "category": "Tyre rotation",
+      "description": "Tyre rotation",
+      "scheduledDate": "2026-12-10",
+      "serviceCentre": "Bengaluru Fleet Service Hub",
+      "estimatedCost": 3500.0,
+      "actualCost": 0.0,
+      "replacementParts": "",
+      "completedDate": null
+    },
+    {
+      "id": "WO-075",
+      "vehicle": "VH-1042",
+      "name": "Mercedes Sprinter",
+      "service": "Engine Servicing",
+      "due": "2026-11-12",
+      "status": "Completed",
+      "vehiclePlate": "KA 03 MN 4821",
+      "category": "Engine Servicing",
+      "description": "Engine Servicing",
+      "scheduledDate": "2026-11-12",
+      "serviceCentre": "Bengaluru Fleet Service Hub",
+      "estimatedCost": 3500.0,
+      "actualCost": 0.0,
+      "replacementParts": "",
+      "completedDate": null
+    },
+    {
+      "id": "WO-074",
+      "vehicle": "VH-1019",
+      "name": "Force Traveller",
+      "service": "General Servicing",
+      "due": "2026-12-14",
+      "status": "Scheduled",
+      "vehiclePlate": "KA 02 EF 3654",
+      "category": "General Servicing",
+      "description": "General Servicing",
+      "scheduledDate": "2026-12-14",
+      "serviceCentre": "Bengaluru Fleet Service Hub",
+      "estimatedCost": 3500.0,
+      "actualCost": 0.0,
+      "replacementParts": "",
+      "completedDate": null
+    },
+    {
+      "id": "WO-073",
+      "vehicle": "VH-1018",
+      "name": "Eicher Pro 2049",
+      "service": "Oil Change",
+      "due": "2026-12-09",
+      "status": "Scheduled",
+      "vehiclePlate": "KA 01 GH 5120",
+      "category": "Oil Change",
+      "description": "Oil Change",
+      "scheduledDate": "2026-12-09",
+      "serviceCentre": "Bengaluru Fleet Service Hub",
+      "estimatedCost": 3500.0,
+      "actualCost": 0.0,
+      "replacementParts": "",
+      "completedDate": null
+    },
+    {
+      "id": "WO-072",
+      "vehicle": "VH-1017",
+      "name": "BharatBenz 1217C",
+      "service": "Brake Inspection",
+      "due": "2026-12-16",
+      "status": "Scheduled",
+      "vehiclePlate": "KA 53 JK 8412",
+      "category": "Brake Inspection",
+      "description": "Brake Inspection",
+      "scheduledDate": "2026-12-16",
+      "serviceCentre": "Bengaluru Fleet Service Hub",
+      "estimatedCost": 3500.0,
+      "actualCost": 0.0,
+      "replacementParts": "",
+      "completedDate": null
+    },
+    {
+      "id": "WO-071",
+      "vehicle": "VH-1016",
+      "name": "Tata 407 Gold",
+      "service": "Tyre Replacement",
+      "due": "2026-12-18",
+      "status": "Scheduled",
+      "vehiclePlate": "KA 05 LM 6239",
+      "category": "Tyre Replacement",
+      "description": "Tyre Replacement",
+      "scheduledDate": "2026-12-18",
+      "serviceCentre": "Bengaluru Fleet Service Hub",
+      "estimatedCost": 3500.0,
+      "actualCost": 0.0,
+      "replacementParts": "",
+      "completedDate": null
+    },
+    {
+      "id": "WO-070",
+      "vehicle": "VH-1015",
+      "name": "Maruti Super Carry",
+      "service": "General Servicing",
+      "due": "2026-11-18",
+      "status": "Completed",
+      "vehiclePlate": "KA 03 NP 1945",
+      "category": "General Servicing",
+      "description": "General Servicing",
+      "scheduledDate": "2026-11-18",
+      "serviceCentre": "Bengaluru Fleet Service Hub",
+      "estimatedCost": 3500.0,
+      "actualCost": 0.0,
+      "replacementParts": "",
+      "completedDate": null
+    },
+    {
+      "id": "WO-069",
+      "vehicle": "VH-1014",
+      "name": "Piaggio Porter 1000",
+      "service": "Unexpected Repairs",
+      "due": "2026-10-28",
+      "status": "Completed",
+      "vehiclePlate": "KA 41 QR 3381",
+      "category": "Unexpected Repairs",
+      "description": "Unexpected Repairs",
+      "scheduledDate": "2026-10-28",
+      "serviceCentre": "Bengaluru Fleet Service Hub",
+      "estimatedCost": 3500.0,
+      "actualCost": 0.0,
+      "replacementParts": "",
+      "completedDate": null
+    },
+    {
+      "id": "WO-068",
+      "vehicle": "VH-1013",
+      "name": "Tata Ultra T.7 Electric",
+      "service": "General Servicing",
+      "due": "2026-12-22",
+      "status": "Scheduled",
+      "vehiclePlate": "KA 01 EV 7701",
+      "category": "General Servicing",
+      "description": "General Servicing",
+      "scheduledDate": "2026-12-22",
+      "serviceCentre": "Bengaluru Fleet Service Hub",
+      "estimatedCost": 3500.0,
+      "actualCost": 0.0,
+      "replacementParts": "",
+      "completedDate": null
+    },
+    {
+      "id": "WO-067",
+      "vehicle": "VH-1012",
+      "name": "Mahindra Furio 7",
+      "service": "Engine Servicing",
+      "due": "2026-12-24",
+      "status": "Scheduled",
+      "vehiclePlate": "KA 04 ST 4509",
+      "category": "Engine Servicing",
+      "description": "Engine Servicing",
+      "scheduledDate": "2026-12-24",
+      "serviceCentre": "Bengaluru Fleet Service Hub",
+      "estimatedCost": 3500.0,
+      "actualCost": 0.0,
+      "replacementParts": "",
+      "completedDate": null
+    },
+    {
+      "id": "WO-066",
+      "vehicle": "VH-1011",
+      "name": "Ashok Leyland Bada Dost",
+      "service": "Oil Change",
+      "due": "2026-11-15",
+      "status": "Completed",
+      "vehiclePlate": "KA 51 UV 6624",
+      "category": "Oil Change",
+      "description": "Oil Change",
+      "scheduledDate": "2026-11-15",
+      "serviceCentre": "Bengaluru Fleet Service Hub",
+      "estimatedCost": 3500.0,
+      "actualCost": 0.0,
+      "replacementParts": "",
+      "completedDate": null
+    },
+    {
+      "id": "WO-065",
+      "vehicle": "VH-1010",
+      "name": "Tata Intra V30",
+      "service": "Engine Servicing",
+      "due": "2026-11-29",
+      "status": "In Progress",
+      "vehiclePlate": "KA 02 WX 9183",
+      "category": "Engine Servicing",
+      "description": "Engine Servicing",
+      "scheduledDate": "2026-11-29",
+      "serviceCentre": "Bengaluru Fleet Service Hub",
+      "estimatedCost": 3500.0,
+      "actualCost": 0.0,
+      "replacementParts": "",
+      "completedDate": null
+    },
+    {
+      "id": "WO-064",
+      "vehicle": "VH-1009",
+      "name": "Isuzu D-Max S-Cab",
+      "service": "Brake Inspection",
+      "due": "2026-12-27",
+      "status": "Scheduled",
+      "vehiclePlate": "KA 05 YZ 5074",
+      "category": "Brake Inspection",
+      "description": "Brake Inspection",
+      "scheduledDate": "2026-12-27",
+      "serviceCentre": "Bengaluru Fleet Service Hub",
+      "estimatedCost": 3500.0,
+      "actualCost": 0.0,
+      "replacementParts": "",
+      "completedDate": null
+    }
+  ],
+  "settings": {
+    "company": "Northstar Logistics",
+    "baseCity": "Bengaluru",
+    "currency": "INR",
+    "gpsGatewayProvider": "Cellular IoT Telematics (4G LTE SIM / MQTT-HTTPS Bridge)",
+    "gpsIngestionSecret": "FF-IOT-KEY-2026",
+    "googleMapsApiKey": ""
+  },
+  "users": [
+    {
+      "id": "8de108f7-04ca-42a5-9b63-fb9c21d3899e",
+      "name": "Balaji Ajay G",
+      "email": "balajiajay1801@gmail.com",
+      "role": "admin",
+      "avatar": "",
+      "passwordHash": "fa4c339c4b8350d1ef3986780ace5be0:5f3063e2cd1550caf92a12a1015dbfc8aed905cbe22d2cae27cc7c2d7a8c6c01efed2477524779878baf889a3bb9be03485c528f41285b0557428fb5c920b8e9",
+      "createdAt": "2026-12-05T17:50:09.994442+00:00"
+    },
+    {
+      "id": "8b4e42e7-50a0-4e27-b682-dcc874a8b027",
+      "name": "Balaji Ajay G",
+      "email": "rrr@gmail.com",
+      "role": "driver",
+      "avatar": "",
+      "passwordHash": "6fd9cd39832b178022a7319bcd4cd3b0:fbbeee8a0ce3d6d60671be876440e5d8b5961fe272b861233f22362d1e9f711fc727094dceff03c03d755e0cf8c7d0b70a0a135ae8af0ae256d8e9a6b679c9f5",
+      "createdAt": "2026-12-06T05:40:00.305101+00:00"
+    }
+  ],
+  "assignments": [
+    {
+      "id": "ASN-301",
+      "driverId": "DR-204",
+      "driverName": "Arjun Mehta",
+      "vehicleId": "VH-1042",
+      "vehiclePlate": "KA 03 MN 4821",
+      "tripId": "TR-2084",
+      "assignmentDate": "2026-11-25T09:15:00Z",
+      "status": "Active",
+      "notes": "Primary Whitefield to Koramangala corridor"
+    },
+    {
+      "id": "ASN-302",
+      "driverId": "DR-165",
+      "driverName": "Ravi Kumar",
+      "vehicleId": "VH-1031",
+      "vehiclePlate": "KA 51 MC 9012",
+      "tripId": "TR-2081",
+      "assignmentDate": "2026-11-25T08:45:00Z",
+      "status": "Active",
+      "notes": "Cold-chain priority dispatch"
+    },
+    {
+      "id": "ASN-303",
+      "driverId": "DR-142",
+      "driverName": "Nisha Rao",
+      "vehicleId": "VH-1019",
+      "vehiclePlate": "KA 02 EF 3654",
+      "tripId": "TR-2083",
+      "assignmentDate": "2026-11-25T09:40:00Z",
+      "status": "Active",
+      "notes": "Peenya to Indiranagar electronics run"
+    },
+    {
+      "id": "ASN-298",
+      "driverId": "DR-187",
+      "driverName": "Priya Nair",
+      "vehicleId": "VH-1038",
+      "vehiclePlate": "KA 05 AB 2207",
+      "tripId": "TR-2079",
+      "assignmentDate": "2026-11-25T07:45:00Z",
+      "status": "Completed",
+      "notes": "Hebbal to MG Road completed ahead of ETA"
+    },
+    {
+      "id": "ASN-304",
+      "driverId": "DR-138",
+      "driverName": "Vikram Shetty",
+      "vehicleId": "VH-1018",
+      "vehiclePlate": "KA 01 GH 5120",
+      "tripId": "TR-2078",
+      "assignmentDate": "2026-11-25T09:00:00Z",
+      "status": "Active",
+      "notes": "Hebbal to Whitefield industrial run"
+    },
+    {
+      "id": "ASN-305",
+      "driverId": "DR-131",
+      "driverName": "Suresh Babu",
+      "vehicleId": "VH-1016",
+      "vehiclePlate": "KA 05 LM 6239",
+      "tripId": "TR-2077",
+      "assignmentDate": "2026-11-25T09:10:00Z",
+      "status": "Active",
+      "notes": "Koramangala to Electronic City lab delivery"
+    },
+    {
+      "id": "ASN-306",
+      "driverId": "DR-126",
+      "driverName": "Ananya Iyer",
+      "vehicleId": "VH-1014",
+      "vehiclePlate": "KA 41 QR 3381",
+      "tripId": "TR-2076",
+      "assignmentDate": "2026-11-25T09:30:00Z",
+      "status": "Active",
+      "notes": "MG Road to Jayanagar eco dispatch"
+    },
+    {
+      "id": "ASN-307",
+      "driverId": "DR-124",
+      "driverName": "Rohan Kulkarni",
+      "vehicleId": "VH-1013",
+      "vehiclePlate": "KA 01 EV 7701",
+      "tripId": "TR-2075",
+      "assignmentDate": "2026-11-25T08:40:00Z",
+      "status": "Active",
+      "notes": "Marathahalli to Yeshwanthpur EV freight"
+    },
+    {
+      "id": "ASN-308",
+      "driverId": "DR-119",
+      "driverName": "Kavitha Menon",
+      "vehicleId": "VH-1011",
+      "vehiclePlate": "KA 51 UV 6624",
+      "tripId": "TR-2074",
+      "assignmentDate": "2026-11-25T09:35:00Z",
+      "status": "Active",
+      "notes": "KR Puram to Indiranagar telecom cargo"
+    },
+    {
+      "id": "ASN-309",
+      "driverId": "DR-129",
+      "driverName": "Deepak Verma",
+      "vehicleId": "VH-1015",
+      "vehiclePlate": "KA 03 NP 1945",
+      "tripId": "TR-2073",
+      "assignmentDate": "2026-11-25T09:25:00Z",
+      "status": "Active",
+      "notes": "HSR Layout to MG Road CNG courier"
+    },
+    {
+      "id": "ASN-310",
+      "driverId": "DR-135",
+      "driverName": "Karthik Reddy",
+      "vehicleId": "VH-1017",
+      "vehiclePlate": "KA 53 JK 8412",
+      "tripId": "TR-2072",
+      "assignmentDate": "2026-11-25T07:20:00Z",
+      "status": "Completed",
+      "notes": "Peenya to Yeshwanthpur heavy switchgear"
+    },
+    {
+      "id": "ASN-311",
+      "driverId": "DR-129",
+      "driverName": "Deepak Verma",
+      "vehicleId": "VH-1015",
+      "vehiclePlate": "KA 03 NP 1945",
+      "tripId": "TR-2071",
+      "assignmentDate": "2026-11-25T07:35:00Z",
+      "status": "Completed",
+      "notes": "Jayanagar to Banashankari morning route"
+    },
+    {
+      "id": "ASN-312",
+      "driverId": "DR-121",
+      "driverName": "Manoj Gowda",
+      "vehicleId": "VH-1012",
+      "vehiclePlate": "KA 04 ST 4509",
+      "tripId": "TR-2070",
+      "assignmentDate": "2026-11-25T08:00:00Z",
+      "status": "Completed",
+      "notes": "Yelahanka to Hebbal morning shuttle"
+    },
+    {
+      "id": "ASN-313",
+      "driverId": "DR-117",
+      "driverName": "Farhan Ali",
+      "vehicleId": "VH-1009",
+      "vehiclePlate": "KA 05 YZ 5074",
+      "tripId": "TR-2069",
+      "assignmentDate": "2026-11-25T09:05:00Z",
+      "status": "Scheduled",
+      "notes": "Banashankari to Koramangala afternoon batch"
+    },
+    {
+      "id": "ASN-314",
+      "driverId": "DR-121",
+      "driverName": "Manoj Gowda",
+      "vehicleId": "VH-1012",
+      "vehiclePlate": "KA 04 ST 4509",
+      "tripId": "TR-2068",
+      "assignmentDate": "2026-11-25T09:10:00Z",
+      "status": "Scheduled",
+      "notes": "Bommanahalli to Whitefield heavy haul"
+    }
+  ],
+  "maintenanceAlerts": [
+    {
+      "id": "ALT-065",
+      "maintenanceId": "WO-065",
+      "vehicleId": "VH-1010",
+      "vehiclePlate": "KA 02 WX 9183",
+      "vehicleName": "Tata Intra V30",
+      "category": "Engine Servicing",
+      "scheduledDate": "2026-11-29",
+      "alertCategory": "Overdue",
+      "status": "Overdue",
+      "createdAt": "2026-12-05T18:33:03.319347+00:00",
+      "resolvedAt": null
+    },
+    {
+      "id": "ALT-073",
+      "maintenanceId": "WO-073",
+      "vehicleId": "VH-1018",
+      "vehiclePlate": "KA 01 GH 5120",
+      "vehicleName": "Eicher Pro 2049",
+      "category": "Oil Change",
+      "scheduledDate": "2026-12-09",
+      "alertCategory": "Upcoming",
+      "status": "Upcoming",
+      "createdAt": "2026-12-05T18:33:03.319347+00:00",
+      "resolvedAt": null
+    },
+    {
+      "id": "ALT-076",
+      "maintenanceId": "WO-076",
+      "vehicleId": "VH-1038",
+      "vehiclePlate": "KA 05 AB 2207",
+      "vehicleName": "Tata Ace Gold",
+      "category": "Tyre rotation",
+      "scheduledDate": "2026-12-10",
+      "alertCategory": "Upcoming",
+      "status": "Upcoming",
+      "createdAt": "2026-12-05T17:51:25.054890+00:00",
+      "resolvedAt": null
+    },
+    {
+      "id": "ALT-083",
+      "maintenanceId": "WO-083",
+      "vehicleId": "VH-1026",
+      "vehiclePlate": "KA 04 CD 7715",
+      "vehicleName": "Mahindra Bolero Pik-Up",
+      "category": "Brake Inspection",
+      "scheduledDate": "2026-11-28",
+      "alertCategory": "Overdue",
+      "status": "Overdue",
+      "createdAt": "2026-11-27T07:00:00Z",
+      "resolvedAt": null
+    },
+    {
+      "id": "ALT-081",
+      "maintenanceId": "WO-081",
+      "vehicleId": "VH-1031",
+      "vehiclePlate": "KA 51 MC 9012",
+      "vehicleName": "Ashok Leyland Dost",
+      "category": "Oil Change",
+      "scheduledDate": "2026-12-02",
+      "alertCategory": "Overdue",
+      "status": "Overdue",
+      "createdAt": "2026-11-28T07:00:00Z",
+      "resolvedAt": null
+    }
+  ],
+  "fuelTransactions": [
+    {
+      "id": "FUEL-401",
+      "vehicleId": "VH-1042",
+      "vehiclePlate": "KA 03 MN 4821",
+      "vehicleName": "Mercedes Sprinter",
+      "fuelType": "Diesel",
+      "quantityLiters": 45.0,
+      "pricePerLitre": 91.5,
+      "totalExpenditure": 4117.5,
+      "refuellingDate": "2026-11-25",
+      "odometerKm": 42860,
+      "notes": "Whitefield IOCL station"
+    },
+    {
+      "id": "FUEL-402",
+      "vehicleId": "VH-1031",
+      "vehiclePlate": "KA 51 MC 9012",
+      "vehicleName": "Ashok Leyland Dost",
+      "fuelType": "Diesel",
+      "quantityLiters": 52.0,
+      "pricePerLitre": 91.5,
+      "totalExpenditure": 4758.0,
+      "refuellingDate": "2026-11-24",
+      "odometerKm": 63120,
+      "notes": "Electronic City HPCL"
+    },
+    {
+      "id": "FUEL-403",
+      "vehicleId": "VH-1019",
+      "vehiclePlate": "KA 02 EF 3654",
+      "vehicleName": "Force Traveller",
+      "fuelType": "Diesel",
+      "quantityLiters": 38.0,
+      "pricePerLitre": 91.2,
+      "totalExpenditure": 3465.6,
+      "refuellingDate": "2026-11-23",
+      "odometerKm": 37810,
+      "notes": "Peenya Shell Pump"
+    },
+    {
+      "id": "FUEL-404",
+      "vehicleId": "VH-1038",
+      "vehiclePlate": "KA 05 AB 2207",
+      "vehicleName": "Tata Ace Gold",
+      "fuelType": "Diesel",
+      "quantityLiters": 24.0,
+      "pricePerLitre": 91.5,
+      "totalExpenditure": 2196.0,
+      "refuellingDate": "2026-11-22",
+      "odometerKm": 28640,
+      "notes": "Yeshwanthpur BPCL"
+    },
+    {
+      "id": "FUEL-405",
+      "vehicleId": "VH-1026",
+      "vehiclePlate": "KA 04 CD 7715",
+      "vehicleName": "Mahindra Bolero Pik-Up",
+      "fuelType": "Diesel",
+      "quantityLiters": 40.0,
+      "pricePerLitre": 91.5,
+      "totalExpenditure": 3660.0,
+      "refuellingDate": "2026-11-20",
+      "odometerKm": 51420,
+      "notes": "Koramangala Depot"
+    },
+    {
+      "id": "FUEL-406",
+      "vehicleId": "VH-1018",
+      "vehiclePlate": "KA 01 GH 5120",
+      "vehicleName": "Eicher Pro 2049",
+      "fuelType": "Diesel",
+      "quantityLiters": 64.0,
+      "pricePerLitre": 91.5,
+      "totalExpenditure": 5856.0,
+      "refuellingDate": "2026-11-24",
+      "odometerKm": 48920,
+      "notes": "Hebbal IOCL Pump"
+    },
+    {
+      "id": "FUEL-407",
+      "vehicleId": "VH-1017",
+      "vehiclePlate": "KA 53 JK 8412",
+      "vehicleName": "BharatBenz 1217C",
+      "fuelType": "Diesel",
+      "quantityLiters": 95.0,
+      "pricePerLitre": 91.4,
+      "totalExpenditure": 8683.0,
+      "refuellingDate": "2026-11-23",
+      "odometerKm": 71400,
+      "notes": "Peenya Industrial Fuel Hub"
+    },
+    {
+      "id": "FUEL-408",
+      "vehicleId": "VH-1016",
+      "vehiclePlate": "KA 05 LM 6239",
+      "vehicleName": "Tata 407 Gold",
+      "fuelType": "Diesel",
+      "quantityLiters": 55.0,
+      "pricePerLitre": 91.5,
+      "totalExpenditure": 5032.5,
+      "refuellingDate": "2026-11-22",
+      "odometerKm": 59200,
+      "notes": "Koramangala BPCL"
+    },
+    {
+      "id": "FUEL-409",
+      "vehicleId": "VH-1015",
+      "vehiclePlate": "KA 03 NP 1945",
+      "vehicleName": "Maruti Super Carry",
+      "fuelType": "CNG",
+      "quantityLiters": 18.0,
+      "pricePerLitre": 84.0,
+      "totalExpenditure": 1512.0,
+      "refuellingDate": "2026-11-25",
+      "odometerKm": 18450,
+      "notes": "Jayanagar GAIL CNG"
+    },
+    {
+      "id": "FUEL-410",
+      "vehicleId": "VH-1014",
+      "vehiclePlate": "KA 41 QR 3381",
+      "vehicleName": "Piaggio Porter 1000",
+      "fuelType": "CNG",
+      "quantityLiters": 21.0,
+      "pricePerLitre": 84.0,
+      "totalExpenditure": 1764.0,
+      "refuellingDate": "2026-11-24",
+      "odometerKm": 24110,
+      "notes": "MG Road CNG Station"
+    },
+    {
+      "id": "FUEL-411",
+      "vehicleId": "VH-1013",
+      "vehiclePlate": "KA 01 EV 7701",
+      "vehicleName": "Tata Ultra T.7 Electric",
+      "fuelType": "Electric",
+      "quantityLiters": 110.0,
+      "pricePerLitre": 11.5,
+      "totalExpenditure": 1265.0,
+      "refuellingDate": "2026-11-25",
+      "odometerKm": 14300,
+      "notes": "Marathahalli DC Fast Charger (kWh)"
+    },
+    {
+      "id": "FUEL-412",
+      "vehicleId": "VH-1012",
+      "vehiclePlate": "KA 04 ST 4509",
+      "vehicleName": "Mahindra Furio 7",
+      "fuelType": "Diesel",
+      "quantityLiters": 72.0,
+      "pricePerLitre": 91.5,
+      "totalExpenditure": 6588.0,
+      "refuellingDate": "2026-11-21",
+      "odometerKm": 46700,
+      "notes": "Yelahanka HPCL"
+    },
+    {
+      "id": "FUEL-413",
+      "vehicleId": "VH-1011",
+      "vehiclePlate": "KA 51 UV 6624",
+      "vehicleName": "Ashok Leyland Bada Dost",
+      "fuelType": "Diesel",
+      "quantityLiters": 42.0,
+      "pricePerLitre": 91.5,
+      "totalExpenditure": 3843.0,
+      "refuellingDate": "2026-11-24",
+      "odometerKm": 32900,
+      "notes": "KR Puram Shell"
+    },
+    {
+      "id": "FUEL-414",
+      "vehicleId": "VH-1009",
+      "vehiclePlate": "KA 05 YZ 5074",
+      "vehicleName": "Isuzu D-Max S-Cab",
+      "fuelType": "Diesel",
+      "quantityLiters": 48.0,
+      "pricePerLitre": 91.5,
+      "totalExpenditure": 4392.0,
+      "refuellingDate": "2026-11-23",
+      "odometerKm": 21950,
+      "notes": "Banashankari IOCL"
+    },
+    {
+      "id": "FUEL-415",
+      "vehicleId": "VH-1010",
+      "vehiclePlate": "KA 02 WX 9183",
+      "vehicleName": "Tata Intra V30",
+      "fuelType": "Diesel",
+      "quantityLiters": 34.0,
+      "pricePerLitre": 91.5,
+      "totalExpenditure": 3111.0,
+      "refuellingDate": "2026-11-22",
+      "odometerKm": 54600,
+      "notes": "Rajajinagar Fleet Pump"
+    }
+  ],
+  "periodicReports": [],
+  "jobLogs": [
+    {
+      "id": "JOB-6305",
+      "jobName": "generate_alerts",
+      "mode": "local_fallback",
+      "status": "Success",
+      "ranAt": "2026-12-05T19:08:16.305886+00:00",
+      "summary": "{'checked': 15, 'upcoming': 2, 'overdue': 3, 'timestamp': '2026-12-05T19:08:16.302553+00:00'}"
+    },
+    {
+      "id": "JOB-9856",
+      "jobName": "generate_reports",
+      "mode": "local_fallback",
+      "status": "Success",
+      "ranAt": "2026-12-05T19:00:49.856775+00:00",
+      "summary": "{'generatedAt': '2026-12-05T19:00:49.853852+00:00', 'maintenanceCount': 15, 'totalMaintenanceCost': 52500.0, 'fuelTransactionsCount': 15, 'totalFuelExpenditure': 60243.6}"
+    },
+    {
+      "id": "JOB-5489",
+      "jobName": "check_maintenance",
+      "mode": "local_fallback",
+      "status": "Success",
+      "ranAt": "2026-12-05T19:00:45.489841+00:00",
+      "summary": "{'checked': 15, 'upcoming': 2, 'overdue': 3, 'timestamp': '2026-12-05T19:00:45.482465+00:00'}"
+    },
+    {
+      "id": "JOB-1111",
+      "jobName": "update_analytics",
+      "mode": "local_fallback",
+      "status": "Success",
+      "ranAt": "2026-12-05T19:00:41.111521+00:00",
+      "summary": "{'id': 'SNAP-1796497241', 'generatedAt': '2026-12-05T19:00:41.063917+00:00', 'fleetUtilisationPct': 61.5, 'onTimeDeliveryPct': 26.7, 'totalMaintenanceCost': 52500.0, 'totalFuelCost"
+    }
+  ],
+  "jwtSecret": "f85acf3d6f34a1e9b7662ab02cc007342d5ed6d5ca0ce62233afe768fef5b1d1",
+  "attendanceLogs": [
+    {
+      "id": "ATT-204-2",
+      "driverId": "DR-204",
+      "date": "2026-12-03",
+      "checkIn": "08:30 IST",
+      "checkOut": "18:15 IST",
+      "status": "Present",
+      "hoursWorked": 9.75,
+      "notes": "Scheduled depot shift"
+    },
+    {
+      "id": "ATT-204-1",
+      "driverId": "DR-204",
+      "date": "2026-12-04",
+      "checkIn": "08:30 IST",
+      "checkOut": "18:15 IST",
+      "status": "Present",
+      "hoursWorked": 9.75,
+      "notes": "Scheduled depot shift"
+    },
+    {
+      "id": "ATT-204-0",
+      "driverId": "DR-204",
+      "date": "2026-12-05",
+      "checkIn": "08:30 IST",
+      "checkOut": "Active Shift",
+      "status": "Present",
+      "hoursWorked": 4.5,
+      "notes": "Scheduled depot shift"
+    },
+    {
+      "id": "ATT-305-2",
+      "driverId": "DR-0305",
+      "date": "2026-12-04",
+      "checkIn": "08:30 IST",
+      "checkOut": "18:15 IST",
+      "status": "Present",
+      "hoursWorked": 9.75,
+      "notes": "Scheduled depot shift"
+    },
+    {
+      "id": "ATT-305-1",
+      "driverId": "DR-0305",
+      "date": "2026-12-05",
+      "checkIn": "08:30 IST",
+      "checkOut": "18:15 IST",
+      "status": "Present",
+      "hoursWorked": 9.75,
+      "notes": "Scheduled depot shift"
+    },
+    {
+      "id": "ATT-305-0",
+      "driverId": "DR-0305",
+      "date": "2026-12-06",
+      "checkIn": "08:30 IST",
+      "checkOut": "Active Shift",
+      "status": "Present",
+      "hoursWorked": 4.5,
+      "notes": "Scheduled depot shift"
+    }
+  ],
+  "driverActivityLogs": [
+    {
+      "id": "ACT-25068",
+      "driverId": "DR-0305",
+      "driverName": "Balaji Ajay G",
+      "action": "Attendance: Clock In",
+      "detail": "Recorded Clock In at 11:10 IST",
+      "actor": "Balaji Ajay G",
+      "timestamp": "2026-12-06T05:40:25.068796+00:00"
+    },
+    {
+      "id": "ACT-24283",
+      "driverId": "DR-0305",
+      "driverName": "Balaji Ajay G",
+      "action": "Attendance: Clock Out",
+      "detail": "Recorded Clock Out at 11:10 IST",
+      "actor": "Balaji Ajay G",
+      "timestamp": "2026-12-06T05:40:24.283351+00:00"
+    },
+    {
+      "id": "ACT-20541",
+      "driverId": "DR-0305",
+      "driverName": "Balaji Ajay G",
+      "action": "Shift Initialized",
+      "detail": "Duty status: Available \u00b7 Vehicle: Unassigned",
+      "actor": "System",
+      "timestamp": "2026-12-06T05:40:20.541907+00:00"
+    },
+    {
+      "id": "ACT-58629",
+      "driverId": "DR-204",
+      "driverName": "Arjun Mehta",
+      "action": "Attendance: Clock In",
+      "detail": "Recorded Clock In at 23:22 IST",
+      "actor": "Balaji Ajay G",
+      "timestamp": "2026-12-05T17:52:38.629227+00:00"
+    },
+    {
+      "id": "ACT-17860",
+      "driverId": "DR-204",
+      "driverName": "Arjun Mehta",
+      "action": "Shift Initialized",
+      "detail": "Duty status: On Trip \u00b7 Vehicle: VH-1042",
+      "actor": "System",
+      "timestamp": "2026-12-05T17:50:17.860949+00:00"
+    }
+  ],
+  "notificationLogs": [
+    {
+      "id": "NTF-2313-PU",
+      "channel": "push",
+      "title": "FleetFlow Operations Broadcast",
+      "message": "hiii baby",
+      "recipient": "rajareddy456.aim@gmail.com",
+      "status": "Delivered",
+      "detail": "Broadcast to WebSocket / Browser Push subscribers",
+      "triggeredBy": "Balaji Ajay G",
+      "sentAt": "2026-12-05T18:57:57.065241+00:00"
+    },
+    {
+      "id": "NTF-2313-SM",
+      "channel": "sms",
+      "title": "FleetFlow Operations Broadcast",
+      "message": "hiii baby",
+      "recipient": "rajareddy456.aim@gmail.com",
+      "status": "Delivered",
+      "detail": "Simulated (configure TWILIO_ACCOUNT_SID, TWILIO_AUTH_TOKEN, TWILIO_PHONE_NUMBER)",
+      "triggeredBy": "Balaji Ajay G",
+      "sentAt": "2026-12-05T18:57:57.065241+00:00"
+    },
+    {
+      "id": "NTF-2313-EM",
+      "channel": "email",
+      "title": "FleetFlow Operations Broadcast",
+      "message": "hiii baby",
+      "recipient": "rajareddy456.aim@gmail.com",
+      "status": "Delivered",
+      "detail": "Delivered via SMTP",
+      "triggeredBy": "Balaji Ajay G",
+      "sentAt": "2026-12-05T18:57:57.065241+00:00"
+    },
+    {
+      "id": "NTF-7065-IN",
+      "channel": "in_app",
+      "title": "FleetFlow Operations Broadcast",
+      "message": "hiii baby",
+      "recipient": "rajareddy456.aim@gmail.com",
+      "status": "Delivered",
+      "detail": "Recorded in workspace inbox",
+      "triggeredBy": "Balaji Ajay G",
+      "sentAt": "2026-12-05T18:57:57.065241+00:00"
+    },
+    {
+      "id": "NTF-9134-PU",
+      "channel": "push",
+      "title": "FleetFlow Operations Broadcast",
+      "message": "hi",
+      "recipient": "rajareddy456.aim@gmail.com",
+      "status": "Delivered",
+      "detail": "Broadcast to WebSocket / Browser Push subscribers",
+      "triggeredBy": "Balaji Ajay G",
+      "sentAt": "2026-12-05T18:55:03.625810+00:00"
+    },
+    {
+      "id": "NTF-9134-SM",
+      "channel": "sms",
+      "title": "FleetFlow Operations Broadcast",
+      "message": "hi",
+      "recipient": "7093029538",
+      "status": "Delivered",
+      "detail": "Simulated (configure TWILIO_ACCOUNT_SID, TWILIO_AUTH_TOKEN, TWILIO_PHONE_NUMBER)",
+      "triggeredBy": "Balaji Ajay G",
+      "sentAt": "2026-12-05T18:55:03.625810+00:00"
+    },
+    {
+      "id": "NTF-9134-EM",
+      "channel": "email",
+      "title": "FleetFlow Operations Broadcast",
+      "message": "hi",
+      "recipient": "rajareddy456.aim@gmail.com",
+      "status": "Delivered",
+      "detail": "Delivered via SMTP",
+      "triggeredBy": "Balaji Ajay G",
+      "sentAt": "2026-12-05T18:55:03.625810+00:00"
+    },
+    {
+      "id": "NTF-3625-IN",
+      "channel": "in_app",
+      "title": "FleetFlow Operations Broadcast",
+      "message": "hi",
+      "recipient": "rajareddy456.aim@gmail.com",
+      "status": "Delivered",
+      "detail": "Recorded in workspace inbox",
+      "triggeredBy": "Balaji Ajay G",
+      "sentAt": "2026-12-05T18:55:03.625810+00:00"
+    },
+    {
+      "id": "NTF-0880-PU",
+      "channel": "push",
+      "title": "FleetFlow Operations Broadcast",
+      "message": "hii",
+      "recipient": "rajareddy456.aim@gmail.com",
+      "status": "Delivered",
+      "detail": "Broadcast to WebSocket / Push subscribers",
+      "triggeredBy": "Balaji Ajay G",
+      "sentAt": "2026-12-05T18:38:55.589199+00:00"
+    },
+    {
+      "id": "NTF-0880-SM",
+      "channel": "sms",
+      "title": "FleetFlow Operations Broadcast",
+      "message": "hii",
+      "recipient": "rajareddy456.aim@gmail.com",
+      "status": "Delivered",
+      "detail": "Dispatched to SMS gateway queue",
+      "triggeredBy": "Balaji Ajay G",
+      "sentAt": "2026-12-05T18:38:55.589199+00:00"
+    },
+    {
+      "id": "NTF-0880-EM",
+      "channel": "email",
+      "title": "FleetFlow Operations Broadcast",
+      "message": "hii",
+      "recipient": "rajareddy456.aim@gmail.com",
+      "status": "Delivered",
+      "detail": "Delivered via SMTP",
+      "triggeredBy": "Balaji Ajay G",
+      "sentAt": "2026-12-05T18:38:55.589199+00:00"
+    },
+    {
+      "id": "NTF-5589-IN",
+      "channel": "in_app",
+      "title": "FleetFlow Operations Broadcast",
+      "message": "hii",
+      "recipient": "rajareddy456.aim@gmail.com",
+      "status": "Delivered",
+      "detail": "Recorded in workspace inbox",
+      "triggeredBy": "Balaji Ajay G",
+      "sentAt": "2026-12-05T18:38:55.589199+00:00"
+    },
+    {
+      "id": "NTF-2786-IN",
+      "channel": "in_app",
+      "title": "FleetFlow Operations Broadcast",
+      "message": "hii",
+      "recipient": "rajareddy456.aim@gmail.com",
+      "status": "Delivered",
+      "detail": "Recorded in workspace inbox",
+      "triggeredBy": "Balaji Ajay G",
+      "sentAt": "2026-12-05T18:34:32.786912+00:00"
+    },
+    {
+      "id": "NTF-1596-EM",
+      "channel": "email",
+      "title": "FleetFlow Operations Broadcast",
+      "message": "hiiii",
+      "recipient": "rajareddy456.aim@gmail.com",
+      "status": "Delivered",
+      "detail": "Delivered via SMTP",
+      "triggeredBy": "Balaji Ajay G",
+      "sentAt": "2026-12-05T18:34:16.549690+00:00"
+    },
+    {
+      "id": "NTF-3224-PU",
+      "channel": "push",
+      "title": "FleetFlow Operations Broadcast",
+      "message": "HIII",
+      "recipient": "balajiajay1801@gmail.com",
+      "status": "Delivered",
+      "detail": "Broadcast to WebSocket / Push subscribers",
+      "triggeredBy": "Balaji Ajay G",
+      "sentAt": "2026-12-05T18:33:27.663095+00:00"
+    },
+    {
+      "id": "NTF-3224-SM",
+      "channel": "sms",
+      "title": "FleetFlow Operations Broadcast",
+      "message": "HIII",
+      "recipient": "balajiajay1801@gmail.com",
+      "status": "Delivered",
+      "detail": "Dispatched to SMS gateway queue",
+      "triggeredBy": "Balaji Ajay G",
+      "sentAt": "2026-12-05T18:33:27.663095+00:00"
+    },
+    {
+      "id": "NTF-3224-EM",
+      "channel": "email",
+      "title": "FleetFlow Operations Broadcast",
+      "message": "HIII",
+      "recipient": "balajiajay1801@gmail.com",
+      "status": "Delivered",
+      "detail": "Delivered via SMTP",
+      "triggeredBy": "Balaji Ajay G",
+      "sentAt": "2026-12-05T18:33:27.663095+00:00"
+    },
+    {
+      "id": "NTF-7663-IN",
+      "channel": "in_app",
+      "title": "FleetFlow Operations Broadcast",
+      "message": "HIII",
+      "recipient": "balajiajay1801@gmail.com",
+      "status": "Delivered",
+      "detail": "Recorded in workspace inbox",
+      "triggeredBy": "Balaji Ajay G",
+      "sentAt": "2026-12-05T18:33:27.663095+00:00"
+    },
+    {
+      "id": "NTF-0763-PU",
+      "channel": "push",
+      "title": "FleetFlow Operations Broadcast",
+      "message": "hehehhehe",
+      "recipient": "balajiajay1801@gmail.com",
+      "status": "Delivered",
+      "detail": "Broadcast to WebSocket / Push subscribers",
+      "triggeredBy": "Balaji Ajay G",
+      "sentAt": "2026-12-05T17:57:50.763113+00:00"
+    },
+    {
+      "id": "NTF-0763-SM",
+      "channel": "sms",
+      "title": "FleetFlow Operations Broadcast",
+      "message": "hehehhehe",
+      "recipient": "balajiajay1801@gmail.com",
+      "status": "Delivered",
+      "detail": "Dispatched to SMS gateway queue",
+      "triggeredBy": "Balaji Ajay G",
+      "sentAt": "2026-12-05T17:57:50.763113+00:00"
+    },
+    {
+      "id": "NTF-0763-EM",
+      "channel": "email",
+      "title": "FleetFlow Operations Broadcast",
+      "message": "hehehhehe",
+      "recipient": "balajiajay1801@gmail.com",
+      "status": "Delivered",
+      "detail": "Simulated (configure SMTP_HOST for live mail)",
+      "triggeredBy": "Balaji Ajay G",
+      "sentAt": "2026-12-05T17:57:50.763113+00:00"
+    },
+    {
+      "id": "NTF-0763-IN",
+      "channel": "in_app",
+      "title": "FleetFlow Operations Broadcast",
+      "message": "hehehhehe",
+      "recipient": "balajiajay1801@gmail.com",
+      "status": "Delivered",
+      "detail": "Recorded in workspace inbox",
+      "triggeredBy": "Balaji Ajay G",
+      "sentAt": "2026-12-05T17:57:50.763113+00:00"
+    },
+    {
+      "id": "NTF-1099-PU",
+      "channel": "push",
+      "title": "Service due 2026-12-10",
+      "message": "Tata Ace Gold \u00b7 Tyre rotation",
+      "recipient": "balajiajay1801@gmail.com",
+      "status": "Delivered",
+      "detail": "Broadcast to WebSocket / Push subscribers",
+      "triggeredBy": "Balaji Ajay G",
+      "sentAt": "2026-12-05T17:50:41.098967+00:00"
+    },
+    {
+      "id": "NTF-1099-SM",
+      "channel": "sms",
+      "title": "Service due 2026-12-10",
+      "message": "Tata Ace Gold \u00b7 Tyre rotation",
+      "recipient": "balajiajay1801@gmail.com",
+      "status": "Delivered",
+      "detail": "Dispatched to SMS gateway queue",
+      "triggeredBy": "Balaji Ajay G",
+      "sentAt": "2026-12-05T17:50:41.098967+00:00"
+    },
+    {
+      "id": "NTF-1099-EM",
+      "channel": "email",
+      "title": "Service due 2026-12-10",
+      "message": "Tata Ace Gold \u00b7 Tyre rotation",
+      "recipient": "balajiajay1801@gmail.com",
+      "status": "Delivered",
+      "detail": "Simulated (configure SMTP_HOST for live mail)",
+      "triggeredBy": "Balaji Ajay G",
+      "sentAt": "2026-12-05T17:50:41.098967+00:00"
+    },
+    {
+      "id": "NTF-1098-IN",
+      "channel": "in_app",
+      "title": "Service due 2026-12-10",
+      "message": "Tata Ace Gold \u00b7 Tyre rotation",
+      "recipient": "balajiajay1801@gmail.com",
+      "status": "Delivered",
+      "detail": "Recorded in workspace inbox",
+      "triggeredBy": "Balaji Ajay G",
+      "sentAt": "2026-12-05T17:50:41.098967+00:00"
+    }
+  ],
+  "_seed15Applied": true,
+  "_m3Seed15Applied": true
+}
