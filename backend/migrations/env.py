@@ -5,13 +5,10 @@ from sqlalchemy import pool
 
 from alembic import context
 
-from app.db.database import Base
+from app.db.database import Base, DATABASE_URL
 import app.models
-import os
-from dotenv import load_dotenv
-load_dotenv()
 
-database_url = os.getenv("DATABASE_URL")
+database_url = DATABASE_URL
 
 if not database_url:
     raise RuntimeError("DATABASE_URL is missing from the .env file")
@@ -50,7 +47,7 @@ def run_migrations_offline() -> None:
     script output.
 
     """
-    url = config.get_main_option("sqlalchemy.url")
+    url = database_url
     context.configure(
         url=url,
         target_metadata=target_metadata,
