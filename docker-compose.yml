@@ -1,0 +1,73 @@
+version: '3.8'
+
+services:
+  # 1. PostgreSQL Relational Database Service
+  postgres:
+    image: postgres:16-alpine
+    container_name: fleetflow-postgres
+    restart: always
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER:-fleetflow}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-fleetflow_secure_2026}
+      POSTGRES_DB: ${POSTGRES_DB:-fleetflow_db}
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+      - ./schema.sql:/docker-entrypoint-initdb.d/01_schema.sql
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U fleetflow -d fleetflow_db"]
+      interval: 5s
+      timeout: 5s
+      retries: 5
+    networks:
+      - fleetflow-network
+
+  # 2. Redis In-Memory Cache & Session Store
+  redis:
+    image: redis:7-alpine
+    container_name: fleetflow-redis
+    restart: always
+    ports:
+      - "6379:6379"
+    volumes:
+      - redis_data:/data
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 5s
+      timeout: 5s
+      retries: 5
+    networks:
+      - fleetflow-network
+
+  # 3. FleetFlow Application Server
+  fleetflow-app:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: fleetflow-backend
+    restart: always
+    environment:
+      - DATABASE_URL=postgresql://fleetflow:fleetflow_secure_2026@postgres:5432/fleetflow_db
+      - REDIS_HOST=redis
+      - REDIS_PORT=6379
+      - JWT_SECRET_KEY=fleetflow-super-secret-key-2026-secure-token-hash
+      - PORT=5000
+      - HOST=0.0.0.0
+    ports:
+      - "5000:5000"
+    depends_on:
+      postgres:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+    networks:
+      - fleetflow-network
+
+volumes:
+  postgres_data:
+  redis_data:
+
+networks:
+  fleetflow-network:
+    driver: bridge
