@@ -1,0 +1,635 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FleetFlow - Enterprise Fleet Monitoring &amp; Logistics Platform (Milestones 1-3)</title>
+    <!-- Tailwind CSS, Leaflet Map & Chart.js -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.3/dist/chart.umd.min.js"></script>
+    <link rel="stylesheet" href="/static/css/style.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        slate: {
+                            850: '#151f32',
+                            950: '#070c18'
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-slate-950 text-slate-100 min-h-screen flex flex-col antialiased selection:bg-blue-600 selection:text-white">
+
+    <!-- Top Navigation Header -->
+    <header class="border-b border-slate-800/80 glass-panel sticky top-0 z-40">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
+            <!-- Brand & Milestone Badge -->
+            <div class="flex items-center gap-3">
+                <div class="w-10 h-10 rounded-xl bg-gradient-to-tr from-blue-600 to-indigo-500 flex items-center justify-center shadow-lg shadow-blue-500/20">
+                    <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 17a2 2 0 11-4 0 2 2 0 014 0zM19 17a2 2 0 11-4 0 2 2 0 014 0z"></path>
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 16V6a1 1 0 00-1-1H4a1 1 0 00-1 1v10a1 1 0 001 1h1m8-1a1 1 0 01-1 1H9m4-1V8a1 1 0 011-1h2.586a1 1 0 01.707.293l3.414 3.414a1 1 0 01.293.707V16a1 1 0 01-1 1h-1m-6-1a1 1 0 001 1h1M5 17a2 2 0 104 0m-4 0a2 2 0 114 0m6 0a2 2 0 104 0m-4 0a2 2 0 114 0"></path>
+                    </svg>
+                </div>
+                <div>
+                    <div class="flex items-center gap-2">
+                        <span class="text-xl font-extrabold tracking-tight bg-gradient-to-r from-white via-slate-200 to-slate-400 bg-clip-text text-transparent">FleetFlow</span>
+                        <span class="px-2 py-0.5 rounded text-[10px] font-bold bg-blue-950 text-blue-400 border border-blue-800 uppercase tracking-wider">Milestones 1-3</span>
+                    </div>
+                    <p class="text-xs text-slate-400">Logistics & Fleet Operations System</p>
+                </div>
+            </div>
+
+            <!-- Navigation Tabs -->
+            <nav class="hidden md:flex items-center gap-4">
+                <button onclick="UI.switchTab('fleet')" data-tab="fleet" class="text-xs font-semibold text-blue-400 border-b-2 border-blue-500 py-5 transition">
+                    Fleet Catalog
+                </button>
+                <button onclick="UI.switchTab('shipments')" data-tab="shipments" class="text-xs font-semibold text-slate-400 border-b-2 border-transparent hover:text-slate-200 py-5 transition">
+                    Shipments &amp; Trips
+                </button>
+                <button onclick="UI.switchTab('tracking')" data-tab="tracking" class="text-xs font-semibold text-slate-400 border-b-2 border-transparent hover:text-slate-200 py-5 transition">
+                    Live GPS &amp; Routes
+                </button>
+                <button onclick="UI.switchTab('maintenance')" data-tab="maintenance" class="text-xs font-semibold text-slate-400 border-b-2 border-transparent hover:text-slate-200 py-5 transition">
+                    Maintenance &amp; Dispatch
+                </button>
+                <button onclick="UI.switchTab('analytics')" data-tab="analytics" class="text-xs font-semibold text-slate-400 border-b-2 border-transparent hover:text-slate-200 py-5 transition">
+                    Analytics &amp; Fuel
+                </button>
+                <button onclick="UI.switchTab('drivers')" data-tab="drivers" class="text-xs font-semibold text-slate-400 border-b-2 border-transparent hover:text-slate-200 py-5 transition">
+                    Drivers
+                </button>
+                <button onclick="UI.switchTab('architecture')" data-tab="architecture" class="text-xs font-semibold text-slate-400 border-b-2 border-transparent hover:text-slate-200 py-5 transition">
+                    Architecture
+                </button>
+            </nav>
+
+            <!-- User Authentication & Quick Role Switcher -->
+            <div class="flex items-center gap-3">
+                <!-- Evaluation Quick Switcher -->
+                <div class="hidden lg:flex items-center gap-1 bg-slate-900 p-1 rounded-lg border border-slate-800 text-xs">
+                    <span class="text-slate-400 px-1 font-medium">Test Role:</span>
+                    <button data-quick-role="Administrator" class="px-2 py-1 rounded bg-slate-800 hover:bg-slate-700 text-purple-300 font-semibold transition" title="Log in as Administrator (Full Write Access)">Admin</button>
+                    <button data-quick-role="Fleet Manager" class="px-2 py-1 rounded bg-slate-800 hover:bg-slate-700 text-blue-300 font-semibold transition" title="Log in as Fleet Manager (Full Write Access)">Manager</button>
+                    <button data-quick-role="Dispatcher" class="px-2 py-1 rounded bg-slate-800 hover:bg-slate-700 text-amber-300 font-semibold transition" title="Log in as Dispatcher (Read-Only Access)">Dispatcher</button>
+                    <button data-quick-role="Driver" class="px-2 py-1 rounded bg-slate-800 hover:bg-slate-700 text-emerald-300 font-semibold transition" title="Log in as Driver (Read-Only Access)">Driver</button>
+                </div>
+
+                <!-- Logged In User Block -->
+                <div id="user-profile-block" class="hidden flex items-center gap-3 pl-2 border-l border-slate-800">
+                    <div class="text-right">
+                        <div id="user-name-display" class="text-xs font-semibold text-slate-200 truncate max-w-[150px]">Eleanor Vance</div>
+                        <span id="user-role-badge" class="text-xs font-semibold px-2 py-0.5 rounded-full bg-purple-900 text-purple-300">Administrator</span>
+                    </div>
+                    <button id="btn-logout" class="p-2 rounded-lg bg-slate-800/80 hover:bg-slate-700 text-slate-400 hover:text-rose-400 transition" title="Logout">
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 16l4-4m0 0l-4-4m4 4H7m6 4v1a3 3 0 01-3 3H6a3 3 0 01-3-3V7a3 3 0 013-3h4a3 3 0 013 3v1"></path></svg>
+                    </button>
+                </div>
+
+                <!-- Log In Trigger Button -->
+                <button id="btn-open-login" onclick="UI.openModal('auth-modal')" class="px-3 py-1.5 rounded-lg bg-blue-600 hover:bg-blue-500 text-white text-xs font-semibold shadow transition">
+                    Sign In / Switch
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- RBAC Warning Banner for Restricted Roles -->
+    <div id="rbac-notice-banner" class="hidden bg-amber-950/40 border-b border-amber-800/40 px-4 py-2 text-xs text-amber-300 flex items-center justify-between">
+        <div class="flex items-center gap-2 max-w-7xl mx-auto w-full">
+            <svg class="w-4 h-4 text-amber-400 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+            <span id="rbac-notice-text">Role restricted: Viewing mode enabled.</span>
+        </div>
+    </div>
+
+    <!-- Main Content Container -->
+    <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 flex-1 w-full">
+
+        <!-- TAB 1: FLEET DASHBOARD -->
+        <section id="fleet-tab" class="space-y-6">
+
+            <!-- Step 5: Fleet Overview KPI Cards -->
+            <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-4">
+                <!-- Total Fleet Count -->
+                <div class="glass-card p-4 rounded-xl border border-slate-800">
+                    <div class="text-xs font-semibold text-slate-400 uppercase tracking-wider">Total Fleet</div>
+                    <div id="stat-total-fleet" class="text-2xl font-black text-white mt-1">--</div>
+                    <div class="text-[11px] text-slate-400 mt-1">Registered Assets</div>
+                </div>
+
+                <!-- Active Vehicles -->
+                <div class="glass-card p-4 rounded-xl border border-emerald-900/30">
+                    <div class="text-xs font-semibold text-emerald-400 uppercase tracking-wider flex items-center gap-1.5">
+                        <span class="w-2 h-2 rounded-full bg-emerald-400 pulse-active"></span>
+                        Active
+                    </div>
+                    <div id="stat-active" class="text-2xl font-black text-emerald-300 mt-1">--</div>
+                    <div class="text-[11px] text-slate-400 mt-1">On Live Routes</div>
+                </div>
+
+                <!-- Vehicles in Maintenance -->
+                <div class="glass-card p-4 rounded-xl border border-rose-900/30">
+                    <div class="text-xs font-semibold text-rose-400 uppercase tracking-wider flex items-center gap-1.5">
+                        <span class="w-2 h-2 rounded-full bg-rose-400"></span>
+                        Maintenance
+                    </div>
+                    <div id="stat-maintenance" class="text-2xl font-black text-rose-300 mt-1">--</div>
+                    <div class="text-[11px] text-slate-400 mt-1">Service & Repairs</div>
+                </div>
+
+                <!-- Idle Vehicles -->
+                <div class="glass-card p-4 rounded-xl border border-amber-900/30">
+                    <div class="text-xs font-semibold text-amber-400 uppercase tracking-wider flex items-center gap-1.5">
+                        <span class="w-2 h-2 rounded-full bg-amber-400"></span>
+                        Idle
+                    </div>
+                    <div id="stat-idle" class="text-2xl font-black text-amber-300 mt-1">--</div>
+                    <div class="text-[11px] text-slate-400 mt-1">Depot Standby</div>
+                </div>
+
+                <!-- Total Drivers -->
+                <div class="glass-card p-4 rounded-xl border border-slate-800">
+                    <div class="text-xs font-semibold text-slate-400 uppercase tracking-wider">Total Drivers</div>
+                    <div id="stat-total-drivers" class="text-2xl font-black text-white mt-1">--</div>
+                    <div class="text-[11px] text-slate-400 mt-1">Licensed Roster</div>
+                </div>
+
+                <!-- Unassigned Drivers -->
+                <div class="glass-card p-4 rounded-xl border border-purple-900/30">
+                    <div class="text-xs font-semibold text-purple-400 uppercase tracking-wider">Unassigned</div>
+                    <div id="stat-unassigned-drivers" class="text-2xl font-black text-purple-300 mt-1">--</div>
+                    <div class="text-[11px] text-slate-400 mt-1">Available for Trips</div>
+                </div>
+            </div>
+
+            <!-- Controls: Search, Filters & Action Buttons -->
+            <div class="glass-panel p-4 rounded-xl border border-slate-800 flex flex-col md:flex-row items-stretch md:items-center justify-between gap-4">
+                
+                <!-- Search bar & Type Filter -->
+                <div class="flex flex-1 flex-col sm:flex-row items-stretch sm:items-center gap-3">
+                    <!-- Text Search -->
+                    <div class="relative flex-1">
+                        <input id="search-input" type="text" placeholder="Search by plate, vehicle type, or driver..." 
+                               class="w-full bg-slate-900 border border-slate-700 rounded-lg px-3.5 py-2 pl-9 text-sm text-slate-200 placeholder-slate-500 focus:outline-none focus:border-blue-500">
+                        <svg class="w-4 h-4 text-slate-500 absolute left-3 top-2.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path></svg>
+                    </div>
+
+                    <!-- Vehicle Type Filter -->
+                    <select id="filter-vehicle-type" class="bg-slate-900 border border-slate-700 rounded-lg px-3 py-2 text-sm text-slate-200 focus:outline-none focus:border-blue-500">
+                        <option value="all">All Vehicle Types</option>
+                        <option value="Heavy Truck">Heavy Truck</option>
+                        <option value="Delivery Van">Delivery Van</option>
+                        <option value="Electric Cargo Van">Electric Cargo Van</option>
+                        <option value="Electric Semi">Electric Semi</option>
+                        <option value="Box Truck">Box Truck</option>
+                        <option value="Cargo Trailer">Cargo Trailer</option>
+                        <option value="Pickup Truck">Pickup Truck</option>
+                    </select>
+                </div>
+
+                <!-- Status Filter Pills & Add Button -->
+                <div class="flex items-center flex-wrap gap-2">
+                    <!-- Status Filter Pills -->
+                    <div class="inline-flex rounded-lg bg-slate-900 p-1 border border-slate-800 text-xs">
+                        <button data-filter-status="all" class="px-2.5 py-1 rounded bg-blue-600 text-white font-medium transition">All</button>
+                        <button data-filter-status="Active" class="px-2.5 py-1 rounded text-slate-400 hover:text-white font-medium transition">Active</button>
+                        <button data-filter-status="Idle" class="px-2.5 py-1 rounded text-slate-400 hover:text-white font-medium transition">Idle</button>
+                        <button data-filter-status="In Maintenance" class="px-2.5 py-1 rounded text-slate-400 hover:text-white font-medium transition">Maintenance</button>
+                    </div>
+
+                    <!-- Refresh Button -->
+                    <button id="btn-refresh" class="p-2 rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-300 transition" title="Refresh Live Fleet Data">
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15"></path></svg>
+                    </button>
+
+                    <!-- Register Vehicle Button (Step 5) -->
+                    <button id="btn-add-vehicle" onclick="Dashboard.openAddVehicleModal()" class="px-3.5 py-2 rounded-lg bg-blue-600 hover:bg-blue-500 text-white text-xs font-bold flex items-center gap-1.5 shadow-lg shadow-blue-600/20 transition">
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4v16m8-8H4"></path></svg>
+                        <span>Register Vehicle</span>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Vehicle Data Table (Step 5) -->
+            <div class="glass-panel rounded-xl border border-slate-800 overflow-hidden shadow-2xl">
+                <div class="overflow-x-auto">
+                    <table class="w-full text-left border-collapse">
+                        <thead>
+                            <tr class="bg-slate-900/90 text-slate-400 text-xs font-semibold uppercase tracking-wider border-b border-slate-800">
+                                <th class="py-3 px-4">License Plate / Model</th>
+                                <th class="py-3 px-4">Type</th>
+                                <th class="py-3 px-4">Payload Capacity</th>
+                                <th class="py-3 px-4">Fuel Type</th>
+                                <th class="py-3 px-4">Assigned Driver</th>
+                                <th class="py-3 px-4">Operational Status</th>
+                                <th class="py-3 px-4">Actions (RBAC)</th>
+                            </tr>
+                        </thead>
+                        <tbody id="vehicles-table-body" class="divide-y divide-slate-800/60 text-sm">
+                            <!-- Populated dynamically via dashboard.js -->
+                        </tbody>
+                    </table>
+                </div>
+
+                <!-- Empty State -->
+                <div id="vehicles-empty-state" class="hidden py-16 text-center">
+                    <svg class="w-12 h-12 mx-auto text-slate-600 mb-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 17a2 2 0 11-4 0 2 2 0 014 0zM19 17a2 2 0 11-4 0 2 2 0 014 0z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 16V6a1 1 0 00-1-1H4a1 1 0 00-1 1v10a1 1 0 001 1h1m8-1a1 1 0 01-1 1H9m4-1V8a1 1 0 011-1h2.586a1 1 0 01.707.293l3.414 3.414a1 1 0 01.293.707V16a1 1 0 01-1 1h-1m-6-1a1 1 0 001 1h1M5 17a2 2 0 104 0m-4 0a2 2 0 114 0m6 0a2 2 0 104 0m-4 0a2 2 0 114 0"></path></svg>
+                    <h3 class="text-base font-semibold text-slate-300">No Vehicles Match Criteria</h3>
+                    <p class="text-xs text-slate-500 mt-1">Try adjusting your status filter, vehicle type, or search terms.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- TAB 2: DRIVER ROSTER -->
+        <section id="drivers-tab" class="hidden space-y-6">
+            <div class="flex items-center justify-between">
+                <div>
+                    <h2 class="text-lg font-bold text-slate-100">Driver Roster & Profiles</h2>
+                    <p class="text-xs text-slate-400">Stores driver profiles, CDL license details, current vehicle assignments, and attendance logs.</p>
+                </div>
+            </div>
+            <div id="drivers-list-container" class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                <!-- Drivers populated dynamically -->
+            </div>
+        </section>
+
+        <!-- TAB 2 & 3: MILESTONE 2 & 3 MODULES -->
+        {% include "partials/m2_shipments.html" %}
+        {% include "partials/m2_tracking.html" %}
+        {% include "partials/m3_maintenance.html" %}
+        {% include "partials/m3_analytics.html" %}
+
+        <!-- TAB: ARCHITECTURE & RBAC REFERENCE -->
+        <section id="architecture-tab" class="hidden space-y-6">
+            <div class="glass-panel p-6 rounded-xl border border-slate-800 space-y-6">
+                <div>
+                    <h2 class="text-xl font-bold text-slate-100">FleetFlow Milestone 1 - Architecture & Design Specifications</h2>
+                    <p class="text-sm text-slate-400 mt-1">Complete mapping of logistics workflows, database schemas, and RBAC security rules.</p>
+                </div>
+
+                <!-- Roles Mapping Matrix -->
+                <div>
+                    <h3 class="text-sm font-semibold text-blue-400 uppercase tracking-wider mb-3">Step 1 & 4: Role-Based Access Control (RBAC) Matrix</h3>
+                    <div class="overflow-x-auto">
+                        <table class="w-full text-left text-xs border border-slate-800">
+                            <thead class="bg-slate-900 text-slate-300">
+                                <tr>
+                                    <th class="p-3 border-b border-slate-800">Role</th>
+                                    <th class="p-3 border-b border-slate-800">Access Scope</th>
+                                    <th class="p-3 border-b border-slate-800">Vehicle CRUD</th>
+                                    <th class="p-3 border-b border-slate-800">Driver Assignment</th>
+                                    <th class="p-3 border-b border-slate-800">Operational Focus</th>
+                                </tr>
+                            </thead>
+                            <tbody class="divide-y divide-slate-800 text-slate-300">
+                                <tr>
+                                    <td class="p-3 font-bold text-purple-300">Administrator</td>
+                                    <td class="p-3"><span class="px-2 py-0.5 rounded bg-purple-950 text-purple-300 border border-purple-800">Full System</span></td>
+                                    <td class="p-3 text-emerald-400 font-bold">Enabled (POST / PUT / DELETE)</td>
+                                    <td class="p-3 text-emerald-400 font-bold">Enabled</td>
+                                    <td class="p-3 text-slate-400">Manages system settings, user roles, global fleet configurations.</td>
+                                </tr>
+                                <tr>
+                                    <td class="p-3 font-bold text-blue-300">Fleet Manager</td>
+                                    <td class="p-3"><span class="px-2 py-0.5 rounded bg-blue-950 text-blue-300 border border-blue-800">Full Fleet</span></td>
+                                    <td class="p-3 text-emerald-400 font-bold">Enabled (POST / PUT / DELETE)</td>
+                                    <td class="p-3 text-emerald-400 font-bold">Enabled</td>
+                                    <td class="p-3 text-slate-400">Oversees vehicle availability, registration, maintenance schedules, utilization.</td>
+                                </tr>
+                                <tr>
+                                    <td class="p-3 font-bold text-amber-300">Dispatcher</td>
+                                    <td class="p-3"><span class="px-2 py-0.5 rounded bg-amber-950 text-amber-300 border border-amber-800">Restricted</span></td>
+                                    <td class="p-3 text-rose-400 font-bold">Blocked (403 Forbidden)</td>
+                                    <td class="p-3 text-rose-400 font-bold">Blocked (403 Forbidden)</td>
+                                    <td class="p-3 text-slate-400">Assigns drivers to vehicles and manages delivery trips without modifying core fleet catalog.</td>
+                                </tr>
+                                <tr>
+                                    <td class="p-3 font-bold text-emerald-300">Driver</td>
+                                    <td class="p-3"><span class="px-2 py-0.5 rounded bg-emerald-950 text-emerald-300 border border-emerald-800">Restricted</span></td>
+                                    <td class="p-3 text-rose-400 font-bold">Blocked (403 Forbidden)</td>
+                                    <td class="p-3 text-rose-400 font-bold">Blocked (403 Forbidden)</td>
+                                    <td class="p-3 text-slate-400">Receives trip assignments, updates delivery statuses, views assigned vehicles.</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+
+                <!-- Database Schemas -->
+                <div>
+                    <h3 class="text-sm font-semibold text-blue-400 uppercase tracking-wider mb-2">Step 2: Relational Database Schemas (PostgreSQL & SQLite)</h3>
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-4 font-mono-code text-xs">
+                        <div class="bg-slate-900 p-4 rounded-lg border border-slate-800">
+                            <div class="text-blue-400 font-bold mb-2">users table</div>
+                            <div class="text-slate-400 space-y-1">
+                                <div>id (PK, AUTOINCREMENT)</div>
+                                <div>username (VARCHAR, UNIQUE)</div>
+                                <div>email (VARCHAR, UNIQUE)</div>
+                                <div>password_hash (TEXT)</div>
+                                <div>role (VARCHAR)</div>
+                                <div>full_name (VARCHAR)</div>
+                                <div>is_active (BOOLEAN)</div>
+                                <div>created_at (TIMESTAMP)</div>
+                            </div>
+                        </div>
+
+                        <div class="bg-slate-900 p-4 rounded-lg border border-slate-800">
+                            <div class="text-blue-400 font-bold mb-2">vehicles table</div>
+                            <div class="text-slate-400 space-y-1">
+                                <div>id (PK, AUTOINCREMENT)</div>
+                                <div>registration_number (UNIQUE)</div>
+                                <div>vehicle_type (VARCHAR)</div>
+                                <div>load_capacity_kg (NUMERIC)</div>
+                                <div>fuel_type (VARCHAR)</div>
+                                <div>assigned_driver_id (FK -> drivers)</div>
+                                <div>operational_status (VARCHAR)</div>
+                                <div>notes (TEXT)</div>
+                            </div>
+                        </div>
+
+                        <div class="bg-slate-900 p-4 rounded-lg border border-slate-800">
+                            <div class="text-blue-400 font-bold mb-2">drivers table</div>
+                            <div class="text-slate-400 space-y-1">
+                                <div>id (PK, AUTOINCREMENT)</div>
+                                <div>full_name (VARCHAR)</div>
+                                <div>email (VARCHAR, UNIQUE)</div>
+                                <div>phone (VARCHAR)</div>
+                                <div>license_number (UNIQUE)</div>
+                                <div>license_type (VARCHAR)</div>
+                                <div>status (Available / On Duty)</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- MODAL 1: AUTHENTICATION / LOGIN / REGISTER / QUICK ROLE -->
+    <div id="auth-modal" class="modal-container hidden fixed inset-0 z-50 items-center justify-center p-4">
+        <div class="modal-backdrop fixed inset-0 bg-slate-950/80 backdrop-blur-sm"></div>
+        <div class="relative glass-panel w-full max-w-md rounded-2xl border border-slate-800 p-6 shadow-2xl z-10">
+            <div class="flex items-center justify-between pb-4 border-b border-slate-800">
+                <div class="flex items-center gap-2">
+                    <div class="w-8 h-8 rounded-lg bg-blue-600 flex items-center justify-center text-white font-bold">FF</div>
+                    <h3 class="text-base font-bold text-slate-100">FleetFlow Authentication</h3>
+                </div>
+                <button onclick="UI.closeModal('auth-modal')" class="text-slate-400 hover:text-white p-1">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path></svg>
+                </button>
+            </div>
+
+            <!-- Quick Evaluation Demo Accounts Bar -->
+            <div class="my-4 p-3 bg-slate-900 rounded-xl border border-slate-800">
+                <div class="text-xs font-semibold text-slate-400 mb-2">Evaluation 1-Click Role Switcher:</div>
+                <div class="grid grid-cols-2 gap-2 text-xs font-semibold">
+                    <button data-quick-role="Administrator" class="p-2 rounded bg-purple-950/60 hover:bg-purple-900/80 text-purple-300 border border-purple-800 text-left">
+                        <div>👑 Administrator</div>
+                        <div class="text-[10px] text-purple-400 font-normal">Full System Access</div>
+                    </button>
+                    <button data-quick-role="Fleet Manager" class="p-2 rounded bg-blue-950/60 hover:bg-blue-900/80 text-blue-300 border border-blue-800 text-left">
+                        <div>🚚 Fleet Manager</div>
+                        <div class="text-[10px] text-blue-400 font-normal">Full Vehicle CRUD</div>
+                    </button>
+                    <button data-quick-role="Dispatcher" class="p-2 rounded bg-amber-950/60 hover:bg-amber-900/80 text-amber-300 border border-amber-800 text-left">
+                        <div>📋 Dispatcher</div>
+                        <div class="text-[10px] text-amber-400 font-normal">Read-Only Route View</div>
+                    </button>
+                    <button data-quick-role="Driver" class="p-2 rounded bg-emerald-950/60 hover:bg-emerald-900/80 text-emerald-300 border border-emerald-800 text-left">
+                        <div>🪪 Driver</div>
+                        <div class="text-[10px] text-emerald-400 font-normal">Read-Only Asset View</div>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Form Tabs -->
+            <div class="flex border-b border-slate-800 mb-4">
+                <button id="tab-btn-login" onclick="showAuthTab('login')" class="flex-1 py-2 text-xs font-bold text-blue-400 border-b-2 border-blue-500">
+                    Sign In
+                </button>
+                <button id="tab-btn-register" onclick="showAuthTab('register')" class="flex-1 py-2 text-xs font-bold text-slate-400 border-b-2 border-transparent">
+                    Create Account
+                </button>
+            </div>
+
+            <!-- Login Form -->
+            <form id="login-form" class="space-y-4">
+                <div id="login-error" class="hidden p-2.5 rounded bg-rose-950/80 border border-rose-800 text-rose-300 text-xs"></div>
+                <div>
+                    <label class="block text-xs font-medium text-slate-400 mb-1">Email or Username</label>
+                    <input id="login-email" type="text" required placeholder="admin@fleetflow.io" value="admin@fleetflow.io"
+                           class="w-full bg-slate-900 border border-slate-700 rounded-lg px-3 py-2 text-sm text-slate-200 focus:outline-none focus:border-blue-500">
+                </div>
+                <div>
+                    <label class="block text-xs font-medium text-slate-400 mb-1">Password</label>
+                    <input id="login-password" type="password" required placeholder="••••••••" value="Admin@123"
+                           class="w-full bg-slate-900 border border-slate-700 rounded-lg px-3 py-2 text-sm text-slate-200 focus:outline-none focus:border-blue-500">
+                </div>
+                <button type="submit" class="w-full py-2.5 rounded-lg bg-blue-600 hover:bg-blue-500 text-white text-sm font-bold shadow-lg shadow-blue-600/30 transition">
+                    Sign In to FleetFlow
+                </button>
+            </form>
+
+            <!-- Register Form -->
+            <form id="register-form" class="hidden space-y-3">
+                <div id="reg-error" class="hidden p-2.5 rounded bg-rose-950/80 border border-rose-800 text-rose-300 text-xs"></div>
+                <div>
+                    <label class="block text-xs font-medium text-slate-400 mb-1">Full Name</label>
+                    <input id="reg-fullname" type="text" required placeholder="e.g. John Doe"
+                           class="w-full bg-slate-900 border border-slate-700 rounded-lg px-3 py-1.5 text-sm text-slate-200 focus:outline-none">
+                </div>
+                <div class="grid grid-cols-2 gap-2">
+                    <div>
+                        <label class="block text-xs font-medium text-slate-400 mb-1">Username</label>
+                        <input id="reg-username" type="text" required placeholder="johndoe"
+                               class="w-full bg-slate-900 border border-slate-700 rounded-lg px-3 py-1.5 text-sm text-slate-200 focus:outline-none">
+                    </div>
+                    <div>
+                        <label class="block text-xs font-medium text-slate-400 mb-1">System Role</label>
+                        <select id="reg-role" class="w-full bg-slate-900 border border-slate-700 rounded-lg px-2 py-1.5 text-sm text-slate-200 focus:outline-none">
+                            <option value="Administrator">Administrator</option>
+                            <option value="Fleet Manager">Fleet Manager</option>
+                            <option value="Dispatcher">Dispatcher</option>
+                            <option value="Driver" selected>Driver</option>
+                        </select>
+                    </div>
+                </div>
+                <div>
+                    <label class="block text-xs font-medium text-slate-400 mb-1">Email</label>
+                    <input id="reg-email" type="email" required placeholder="john@example.com"
+                           class="w-full bg-slate-900 border border-slate-700 rounded-lg px-3 py-1.5 text-sm text-slate-200 focus:outline-none">
+                </div>
+                <div>
+                    <label class="block text-xs font-medium text-slate-400 mb-1">Password</label>
+                    <input id="reg-password" type="password" required placeholder="Min 6 characters"
+                           class="w-full bg-slate-900 border border-slate-700 rounded-lg px-3 py-1.5 text-sm text-slate-200 focus:outline-none">
+                </div>
+                <button type="submit" class="w-full py-2.5 rounded-lg bg-emerald-600 hover:bg-emerald-500 text-white text-sm font-bold shadow-lg shadow-emerald-600/30 transition">
+                    Register New Account
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <!-- MODAL 2: VEHICLE REGISTRATION & EDIT MODAL (Step 5) -->
+    <div id="vehicle-modal" class="modal-container hidden fixed inset-0 z-50 items-center justify-center p-4">
+        <div class="modal-backdrop fixed inset-0 bg-slate-950/80 backdrop-blur-sm"></div>
+        <div class="relative glass-panel w-full max-w-lg rounded-2xl border border-slate-800 p-6 shadow-2xl z-10 max-h-[90vh] overflow-y-auto">
+            <div class="flex items-center justify-between pb-4 border-b border-slate-800">
+                <h3 id="vehicle-modal-title" class="text-base font-bold text-slate-100">Register New Fleet Asset</h3>
+                <button onclick="UI.closeModal('vehicle-modal')" class="text-slate-400 hover:text-white p-1">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path></svg>
+                </button>
+            </div>
+
+            <form id="vehicle-modal-form" class="space-y-4 mt-4">
+                <input type="hidden" id="vehicle-id-input">
+                <div id="vehicle-modal-error" class="hidden p-2.5 rounded bg-rose-950/80 border border-rose-800 text-rose-300 text-xs"></div>
+
+                <div class="grid grid-cols-2 gap-4">
+                    <div>
+                        <label class="block text-xs font-medium text-slate-400 mb-1">License Plate Number *</label>
+                        <input id="vehicle-plate" type="text" required placeholder="e.g. FL-TRK-777"
+                               class="w-full bg-slate-900 border border-slate-700 rounded-lg px-3 py-2 text-sm text-slate-200 font-mono-code uppercase focus:outline-none focus:border-blue-500">
+                    </div>
+                    <div>
+                        <label class="block text-xs font-medium text-slate-400 mb-1">Vehicle Type *</label>
+                        <select id="vehicle-type" class="w-full bg-slate-900 border border-slate-700 rounded-lg px-3 py-2 text-sm text-slate-200 focus:outline-none focus:border-blue-500">
+                            <option value="Heavy Truck">Heavy Truck</option>
+                            <option value="Delivery Van">Delivery Van</option>
+                            <option value="Electric Cargo Van">Electric Cargo Van</option>
+                            <option value="Electric Semi">Electric Semi</option>
+                            <option value="Box Truck">Box Truck</option>
+                            <option value="Cargo Trailer">Cargo Trailer</option>
+                            <option value="Pickup Truck">Pickup Truck</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-2 gap-4">
+                    <div>
+                        <label class="block text-xs font-medium text-slate-400 mb-1">Load Capacity (kg) *</label>
+                        <input id="vehicle-capacity" type="number" step="100" min="100" required placeholder="e.g. 24000"
+                               class="w-full bg-slate-900 border border-slate-700 rounded-lg px-3 py-2 text-sm text-slate-200 focus:outline-none focus:border-blue-500">
+                    </div>
+                    <div>
+                        <label class="block text-xs font-medium text-slate-400 mb-1">Fuel Type *</label>
+                        <select id="vehicle-fuel" class="w-full bg-slate-900 border border-slate-700 rounded-lg px-3 py-2 text-sm text-slate-200 focus:outline-none focus:border-blue-500">
+                            <option value="Diesel">Diesel</option>
+                            <option value="Electric">Electric</option>
+                            <option value="Petrol">Petrol</option>
+                            <option value="Hybrid">Hybrid</option>
+                            <option value="CNG">CNG</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-2 gap-4">
+                    <div>
+                        <label class="block text-xs font-medium text-slate-400 mb-1">Operational Status *</label>
+                        <select id="vehicle-status" class="w-full bg-slate-900 border border-slate-700 rounded-lg px-3 py-2 text-sm text-slate-200 focus:outline-none focus:border-blue-500">
+                            <option value="Active">Active (In Operation)</option>
+                            <option value="Idle" selected>Idle (Depot Standby)</option>
+                            <option value="In Maintenance">In Maintenance</option>
+                        </select>
+                    </div>
+                    <div>
+                        <label class="block text-xs font-medium text-slate-400 mb-1">Assigned Driver</label>
+                        <select id="vehicle-driver-select" class="w-full bg-slate-900 border border-slate-700 rounded-lg px-3 py-2 text-sm text-slate-200 focus:outline-none focus:border-blue-500">
+                            <option value="">-- No Driver (Idle) --</option>
+                            <!-- Populated dynamically -->
+                        </select>
+                    </div>
+                </div>
+
+                <div>
+                    <label class="block text-xs font-medium text-slate-400 mb-1">Asset Notes & Description</label>
+                    <textarea id="vehicle-notes" rows="2" placeholder="e.g. Make, model, maintenance history or specific route assignment..."
+                              class="w-full bg-slate-900 border border-slate-700 rounded-lg px-3 py-2 text-sm text-slate-200 focus:outline-none focus:border-blue-500"></textarea>
+                </div>
+
+                <div class="flex items-center justify-end gap-3 pt-3 border-t border-slate-800">
+                    <button type="button" onclick="UI.closeModal('vehicle-modal')" class="px-4 py-2 rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-300 text-xs font-semibold">
+                        Cancel
+                    </button>
+                    <button type="submit" class="px-5 py-2 rounded-lg bg-blue-600 hover:bg-blue-500 text-white text-xs font-bold shadow-lg shadow-blue-600/30">
+                        Save Vehicle
+                    </button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- MODAL 3: ASSIGN DRIVER QUICK MODAL -->
+    <div id="assign-driver-modal" class="modal-container hidden fixed inset-0 z-50 items-center justify-center p-4">
+        <div class="modal-backdrop fixed inset-0 bg-slate-950/80 backdrop-blur-sm"></div>
+        <div class="relative glass-panel w-full max-w-md rounded-2xl border border-slate-800 p-6 shadow-2xl z-10">
+            <div class="flex items-center justify-between pb-4 border-b border-slate-800">
+                <h3 class="text-base font-bold text-slate-100">Assign Driver to <span id="modal-assign-plate" class="text-blue-400 font-mono-code">--</span></h3>
+                <button onclick="UI.closeModal('assign-driver-modal')" class="text-slate-400 hover:text-white p-1">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path></svg>
+                </button>
+            </div>
+
+            <form id="assign-driver-form" class="space-y-4 mt-4">
+                <input type="hidden" id="modal-assign-vehicle-id">
+                <div>
+                    <label class="block text-xs font-medium text-slate-400 mb-2">Select Driver from Roster</label>
+                    <select id="modal-assign-driver-select" class="w-full bg-slate-900 border border-slate-700 rounded-lg px-3 py-2 text-sm text-slate-200 focus:outline-none focus:border-blue-500">
+                        <!-- Populated dynamically -->
+                    </select>
+                </div>
+
+                <div class="flex items-center justify-end gap-3 pt-3 border-t border-slate-800">
+                    <button type="button" onclick="UI.closeModal('assign-driver-modal')" class="px-4 py-2 rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-300 text-xs font-semibold">
+                        Cancel
+                    </button>
+                    <button type="submit" class="px-5 py-2 rounded-lg bg-blue-600 hover:bg-blue-500 text-white text-xs font-bold shadow-lg shadow-blue-600/30">
+                        Confirm Assignment
+                    </button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- UI Tab switching script for auth modal -->
+    <script>
+        function showAuthTab(tab) {
+            const loginForm = document.getElementById('login-form');
+            const regForm = document.getElementById('register-form');
+            const tabBtnLogin = document.getElementById('tab-btn-login');
+            const tabBtnReg = document.getElementById('tab-btn-register');
+
+            if (tab === 'login') {
+                loginForm.classList.remove('hidden');
+                regForm.classList.add('hidden');
+                tabBtnLogin.className = 'flex-1 py-2 text-xs font-bold text-blue-400 border-b-2 border-blue-500';
+                tabBtnReg.className = 'flex-1 py-2 text-xs font-bold text-slate-400 border-b-2 border-transparent';
+            } else {
+                loginForm.classList.add('hidden');
+                regForm.classList.remove('hidden');
+                tabBtnLogin.className = 'flex-1 py-2 text-xs font-bold text-slate-400 border-b-2 border-transparent';
+                tabBtnReg.className = 'flex-1 py-2 text-xs font-bold text-emerald-400 border-b-2 border-emerald-500';
+            }
+        }
+    </script>
+
+    {% include "partials/m2_m3_modals.html" %}
+
+    <!-- App JavaScript -->
+    <script src="/static/js/api.js"></script>
+    <script src="/static/js/auth.js"></script>
+    <script src="/static/js/dashboard.js"></script>
+    <script src="/static/js/operations.js"></script>
+    <script src="/static/js/analytics_ui.js"></script>
+    <script src="/static/js/app.js"></script>
+</body>
+</html>

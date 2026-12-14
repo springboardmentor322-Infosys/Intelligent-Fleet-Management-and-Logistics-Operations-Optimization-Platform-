@@ -1,0 +1,38 @@
+# Render Blueprint Configuration for FleetFlow (Milestones 1, 2 & 3)
+services:
+  - type: web
+    name: fleetflow-web
+    env: python
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: python run.py
+    healthCheckPath: /api/health
+    envVars:
+      - key: HOST
+        value: 0.0.0.0
+      - key: DEBUG
+        value: "False"
+      - key: JWT_SECRET_KEY
+        generateValue: true
+      - key: CORS_ORIGINS
+        value: "*"
+      - key: DATABASE_URL
+        fromDatabase:
+          name: fleetflow-postgres
+          property: connectionString
+      - key: REDIS_URL
+        fromService:
+          type: redis
+          name: fleetflow-redis
+          property: connectionString
+
+  - type: redis
+    name: fleetflow-redis
+    plan: free
+    ipAllowList: []
+
+databases:
+  - name: fleetflow-postgres
+    databaseName: fleetflow_db
+    user: fleetflow
+    plan: free

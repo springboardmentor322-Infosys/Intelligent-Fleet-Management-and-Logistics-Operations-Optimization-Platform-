@@ -1,0 +1,83 @@
+<!-- TAB: SHIPMENTS & TRIP SCHEDULING (MILESTONE 2) -->
+<section id="shipments-tab" class="hidden space-y-6">
+    <!-- Delayed Shipments Alert Panel -->
+    <div id="delayed-shipments-panel" class="hidden glass-panel p-4 rounded-xl border border-rose-800/60 space-y-3">
+        <div class="flex items-center justify-between">
+            <h3 class="text-sm font-bold text-rose-300">Delayed Shipments Attention Required</h3>
+            <span class="text-xs text-rose-400">Flagged via ETA &amp; Delivery Monitor</span>
+        </div>
+        <div id="delayed-shipments-list" class="grid grid-cols-1 md:grid-cols-2 gap-3"></div>
+    </div>
+
+    <!-- Shipments Header & Controls -->
+    <div class="glass-panel p-4 rounded-xl border border-slate-800 flex flex-col md:flex-row items-stretch md:items-center justify-between gap-4">
+        <div class="flex flex-1 items-center gap-3">
+            <input id="shipment-search-input" type="text" placeholder="Search shipment ID, origin, destination, client..."
+                   class="flex-1 bg-slate-900 border border-slate-700 rounded-lg px-3.5 py-2 text-sm text-slate-200 placeholder-slate-500 focus:outline-none focus:border-blue-500">
+        </div>
+        <div class="flex items-center flex-wrap gap-2">
+            <div class="inline-flex rounded-lg bg-slate-900 p-1 border border-slate-800 text-xs">
+                <button data-shipment-status="all" class="px-2.5 py-1 rounded bg-blue-600 text-white font-medium">All</button>
+                <button data-shipment-status="Created" class="px-2.5 py-1 rounded text-slate-400 hover:text-white font-medium">Created</button>
+                <button data-shipment-status="Assigned" class="px-2.5 py-1 rounded text-slate-400 hover:text-white font-medium">Assigned</button>
+                <button data-shipment-status="In Transit" class="px-2.5 py-1 rounded text-slate-400 hover:text-white font-medium">In Transit</button>
+                <button data-shipment-status="delayed_only" class="px-2.5 py-1 rounded text-slate-400 hover:text-white font-medium">Delayed</button>
+                <button data-shipment-status="Delivered" class="px-2.5 py-1 rounded text-slate-400 hover:text-white font-medium">Delivered</button>
+            </div>
+            <button onclick="Operations.openCreateShipmentModal()" class="px-3.5 py-2 rounded-lg bg-blue-600 hover:bg-blue-500 text-white text-xs font-bold">
+                + Register Shipment
+            </button>
+        </div>
+    </div>
+
+    <!-- Shipments Table -->
+    <div class="glass-panel rounded-xl border border-slate-800 overflow-hidden">
+        <div class="px-4 py-3 border-b border-slate-800 flex items-center justify-between">
+            <h2 class="text-sm font-bold text-slate-100">Shipment Tracking Catalog</h2>
+            <span class="text-xs text-slate-400">Workflow: Created → Assigned → In Transit → Delivered</span>
+        </div>
+        <div class="overflow-x-auto">
+            <table class="w-full text-left border-collapse">
+                <thead>
+                    <tr class="bg-slate-900/90 text-slate-400 text-xs font-semibold uppercase border-b border-slate-800">
+                        <th class="py-3 px-4">Shipment / Client</th>
+                        <th class="py-3 px-4">Origin → Destination</th>
+                        <th class="py-3 px-4">Trip / Vehicle / Driver</th>
+                        <th class="py-3 px-4">Status</th>
+                        <th class="py-3 px-4">ETA (UTC)</th>
+                        <th class="py-3 px-4">Actions</th>
+                    </tr>
+                </thead>
+                <tbody id="shipments-table-body" class="divide-y divide-slate-800/60 text-sm"></tbody>
+            </table>
+        </div>
+    </div>
+
+    <!-- Trip Scheduling Section -->
+    <div class="glass-panel rounded-xl border border-slate-800 overflow-hidden">
+        <div class="px-4 py-3 border-b border-slate-800 flex items-center justify-between">
+            <div>
+                <h2 class="text-sm font-bold text-slate-100">Trip Scheduling &amp; Dispatch Board</h2>
+                <p class="text-xs text-slate-400">Connects one vehicle, one driver, and one route with conflict validation.</p>
+            </div>
+            <button onclick="Operations.openScheduleTripModal()" class="px-3.5 py-2 rounded-lg bg-emerald-600 hover:bg-emerald-500 text-white text-xs font-bold">
+                + Schedule New Trip
+            </button>
+        </div>
+        <div class="overflow-x-auto">
+            <table class="w-full text-left border-collapse">
+                <thead>
+                    <tr class="bg-slate-900/90 text-slate-400 text-xs font-semibold uppercase border-b border-slate-800">
+                        <th class="py-3 px-4">Trip / Route</th>
+                        <th class="py-3 px-4">Corridor</th>
+                        <th class="py-3 px-4">Vehicle &amp; Driver</th>
+                        <th class="py-3 px-4">Status</th>
+                        <th class="py-3 px-4">Estimated Arrival</th>
+                        <th class="py-3 px-4">Controls</th>
+                    </tr>
+                </thead>
+                <tbody id="trips-table-body" class="divide-y divide-slate-800/60 text-sm"></tbody>
+            </table>
+        </div>
+    </div>
+</section>

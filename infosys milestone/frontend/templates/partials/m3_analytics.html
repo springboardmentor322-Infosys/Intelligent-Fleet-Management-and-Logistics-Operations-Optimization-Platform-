@@ -1,0 +1,146 @@
+<!-- TAB: PERFORMANCE ANALYTICS, FUEL MONITORING & BACKGROUND JOBS (MILESTONE 3) -->
+<section id="analytics-tab" class="hidden space-y-6">
+    <!-- Dashboard Filters -->
+    <div class="glass-panel p-4 rounded-xl border border-slate-800 flex flex-wrap items-center justify-between gap-3">
+        <div class="text-sm font-bold text-slate-100">Fleet Performance &amp; Operational Analytics</div>
+        <div class="flex flex-wrap items-center gap-2">
+            <select id="analytics-filter-vehicle" onchange="AnalyticsUI.loadAnalyticsDashboard()" class="bg-slate-900 border border-slate-700 rounded-lg px-2.5 py-1.5 text-xs text-slate-200"></select>
+            <select id="analytics-filter-driver" onchange="AnalyticsUI.loadAnalyticsDashboard()" class="bg-slate-900 border border-slate-700 rounded-lg px-2.5 py-1.5 text-xs text-slate-200"></select>
+            <select id="analytics-filter-trip-status" onchange="AnalyticsUI.loadAnalyticsDashboard()" class="bg-slate-900 border border-slate-700 rounded-lg px-2.5 py-1.5 text-xs text-slate-200">
+                <option value="">All Trip Statuses</option>
+                <option value="Completed">Completed</option>
+                <option value="In Transit">In Transit</option>
+                <option value="Scheduled">Scheduled</option>
+                <option value="Delayed">Delayed</option>
+                <option value="Cancelled">Cancelled</option>
+            </select>
+            <input id="analytics-start-date" type="date" onchange="AnalyticsUI.loadAnalyticsDashboard()" class="bg-slate-900 border border-slate-700 rounded-lg px-2 py-1.5 text-xs text-slate-200">
+            <input id="analytics-end-date" type="date" onchange="AnalyticsUI.loadAnalyticsDashboard()" class="bg-slate-900 border border-slate-700 rounded-lg px-2 py-1.5 text-xs text-slate-200">
+        </div>
+    </div>
+
+    <!-- Performance KPI Summary Cards -->
+    <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-4">
+        <div class="glass-card p-4 rounded-xl border border-slate-800">
+            <div class="text-xs font-semibold text-slate-400 uppercase">Fleet Utilisation</div>
+            <div id="an-utilisation" class="text-2xl font-black text-blue-300 mt-1">--%</div>
+        </div>
+        <div class="glass-card p-4 rounded-xl border border-emerald-900/40">
+            <div class="text-xs font-semibold text-emerald-400 uppercase">On-Time Delivery</div>
+            <div id="an-ontime-pct" class="text-2xl font-black text-emerald-300 mt-1">--%</div>
+        </div>
+        <div class="glass-card p-4 rounded-xl border border-slate-800">
+            <div class="text-xs font-semibold text-slate-400 uppercase">Total Distance</div>
+            <div id="an-total-distance" class="text-xl font-black text-white mt-1">-- km</div>
+        </div>
+        <div class="glass-card p-4 rounded-xl border border-amber-900/40">
+            <div class="text-xs font-semibold text-amber-400 uppercase">Avg Fuel Efficiency</div>
+            <div id="an-avg-fuel-eff" class="text-xl font-black text-amber-300 mt-1">-- km/L</div>
+        </div>
+        <div class="glass-card p-4 rounded-xl border border-slate-800">
+            <div class="text-xs font-semibold text-slate-400 uppercase">Drivers On Trip</div>
+            <div id="an-driver-ontrip" class="text-2xl font-black text-purple-300 mt-1">--</div>
+        </div>
+        <div class="glass-card p-4 rounded-xl border border-slate-800">
+            <div class="text-xs font-semibold text-slate-400 uppercase">Drivers Available</div>
+            <div id="an-driver-avail" class="text-2xl font-black text-emerald-300 mt-1">--</div>
+        </div>
+    </div>
+
+    <!-- Operational Insights -->
+    <div class="glass-panel p-4 rounded-xl border border-slate-800 space-y-3">
+        <h3 class="text-sm font-bold text-slate-100">Automated Operational Insights</h3>
+        <div id="operational-insights-list" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-3"></div>
+    </div>
+
+    <!-- Interactive Charts Grid -->
+    <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+        <div class="glass-panel p-5 rounded-xl border border-slate-800">
+            <h3 class="text-sm font-bold text-slate-100 mb-3">Vehicle Utilisation Breakdown</h3>
+            <div class="h-64 flex items-center justify-center"><canvas id="chart-utilisation"></canvas></div>
+        </div>
+        <div class="glass-panel p-5 rounded-xl border border-slate-800">
+            <h3 class="text-sm font-bold text-slate-100 mb-3">Trip Performance Overview</h3>
+            <div class="h-64"><canvas id="chart-trips"></canvas></div>
+        </div>
+        <div class="glass-panel p-5 rounded-xl border border-slate-800">
+            <h3 class="text-sm font-bold text-slate-100 mb-3">Driver Performance Comparison</h3>
+            <div class="h-64"><canvas id="chart-drivers"></canvas></div>
+        </div>
+        <div class="glass-panel p-5 rounded-xl border border-slate-800">
+            <h3 class="text-sm font-bold text-slate-100 mb-3">Vehicle Fuel Spend &amp; Efficiency</h3>
+            <div class="h-64"><canvas id="chart-fuel"></canvas></div>
+        </div>
+    </div>
+
+    <!-- Fuel Monitoring Management -->
+    <div class="glass-panel rounded-xl border border-slate-800 overflow-hidden">
+        <div class="p-4 border-b border-slate-800 flex flex-col lg:flex-row lg:items-center justify-between gap-3">
+            <div>
+                <h3 class="text-sm font-bold text-slate-100">Fuel Monitoring &amp; Expense Ledger</h3>
+                <div class="text-xs text-slate-400 mt-0.5">
+                    Total Consumed: <strong id="fuel-total-liters" class="text-blue-300">0 L</strong> •
+                    Total Expenditure: <strong id="fuel-total-cost" class="text-emerald-300">$0.00</strong>
+                </div>
+            </div>
+            <div class="flex flex-wrap items-center gap-2">
+                <select id="fuel-filter-vehicle" onchange="AnalyticsUI.loadFuel()" class="bg-slate-900 border border-slate-700 rounded-lg px-2.5 py-1.5 text-xs text-slate-200"></select>
+                <select id="fuel-filter-type" onchange="AnalyticsUI.loadFuel()" class="bg-slate-900 border border-slate-700 rounded-lg px-2.5 py-1.5 text-xs text-slate-200">
+                    <option value="">All Fuel Types</option>
+                    <option value="Diesel">Diesel</option>
+                    <option value="Petrol">Petrol</option>
+                    <option value="Electric">Electric</option>
+                    <option value="Hybrid">Hybrid</option>
+                </select>
+                <button onclick="API.fuel.exportCsv()" class="px-3 py-1.5 rounded-lg bg-slate-800 hover:bg-slate-700 text-emerald-300 text-xs font-semibold border border-slate-700">
+                    Export Fuel CSV
+                </button>
+                <button onclick="AnalyticsUI.openFuelModal()" class="px-3.5 py-1.5 rounded-lg bg-blue-600 hover:bg-blue-500 text-white text-xs font-bold">
+                    + Add Fuel Record
+                </button>
+            </div>
+        </div>
+        <div class="overflow-x-auto">
+            <table class="w-full text-left border-collapse">
+                <thead>
+                    <tr class="bg-slate-900/90 text-slate-400 text-xs font-semibold uppercase border-b border-slate-800">
+                        <th class="py-2.5 px-4">Vehicle</th>
+                        <th class="py-2.5 px-4">Fuel Type</th>
+                        <th class="py-2.5 px-4">Quantity &amp; Rate</th>
+                        <th class="py-2.5 px-4">Total Cost</th>
+                        <th class="py-2.5 px-4">Efficiency</th>
+                        <th class="py-2.5 px-4">Date &amp; Station</th>
+                    </tr>
+                </thead>
+                <tbody id="fuel-table-body" class="divide-y divide-slate-800/60"></tbody>
+            </table>
+        </div>
+    </div>
+
+    <!-- Background Scheduler Jobs Log -->
+    <div class="glass-panel rounded-xl border border-slate-800 overflow-hidden">
+        <div class="p-4 border-b border-slate-800 flex flex-wrap items-center justify-between gap-3">
+            <div>
+                <h3 class="text-sm font-bold text-slate-100">Automated Background Job Scheduler</h3>
+                <p class="text-xs text-slate-400">Runs periodic maintenance checks, report snapshots, and GPS ticks via Python threading.</p>
+            </div>
+            <div class="flex flex-wrap gap-2">
+                <button onclick="AnalyticsUI.triggerJob('check_maintenance_schedules')" class="px-3 py-1.5 rounded-lg bg-slate-800 hover:bg-slate-700 text-amber-300 text-xs font-semibold">Run Maintenance Check</button>
+                <button onclick="AnalyticsUI.triggerJob('generate_periodic_reports')" class="px-3 py-1.5 rounded-lg bg-slate-800 hover:bg-slate-700 text-blue-300 text-xs font-semibold">Run Report Snapshot</button>
+            </div>
+        </div>
+        <div class="overflow-x-auto">
+            <table class="w-full text-left border-collapse">
+                <thead>
+                    <tr class="bg-slate-900/90 text-slate-400 text-xs font-semibold uppercase border-b border-slate-800">
+                        <th class="py-2 px-3">Job Name</th>
+                        <th class="py-2 px-3">Status</th>
+                        <th class="py-2 px-3">Execution Details</th>
+                        <th class="py-2 px-3">Executed At</th>
+                    </tr>
+                </thead>
+                <tbody id="jobs-log-body" class="divide-y divide-slate-800/60"></tbody>
+            </table>
+        </div>
+    </div>
+</section>

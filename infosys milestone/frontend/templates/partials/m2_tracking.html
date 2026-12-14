@@ -1,0 +1,84 @@
+<!-- TAB: LIVE GPS MAP & ROUTE OPTIMIZATION (MILESTONE 2) -->
+<section id="tracking-tab" class="hidden space-y-6">
+    <!-- Top Live Control Bar -->
+    <div class="glass-panel p-4 rounded-xl border border-slate-800 flex flex-wrap items-center justify-between gap-3">
+        <div class="flex items-center gap-3">
+            <h2 class="text-base font-bold text-slate-100">Real-Time Fleet GPS &amp; Route Optimizer</h2>
+            <span id="realtime-status-badge" class="px-2.5 py-1 rounded-full text-[11px] font-bold bg-slate-800 text-slate-300 border border-slate-700">
+                CONNECTING...
+            </span>
+        </div>
+        <div class="flex flex-wrap items-center gap-2">
+            <button onclick="Operations.simulateGpsTick()" class="px-3 py-1.5 rounded-lg bg-blue-600 hover:bg-blue-500 text-white text-xs font-bold">
+                Simulate GPS Tick
+            </button>
+            <button id="btn-toggle-autosim" onclick="Operations.toggleAutoSim()" class="px-3 py-1.5 rounded-lg bg-emerald-600 hover:bg-emerald-500 text-white text-xs font-bold">
+                Start Auto-GPS
+            </button>
+        </div>
+    </div>
+
+    <!-- Map + Live Feed Grid -->
+    <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+        <div class="lg:col-span-2 glass-panel p-4 rounded-xl border border-slate-800 space-y-3">
+            <div class="flex items-center justify-between text-xs text-slate-400">
+                <span>Interactive Map (Simulated coordinates clearly tagged for development/testing)</span>
+                <span class="font-mono-code text-amber-300">SIMULATED TEST DATA</span>
+            </div>
+            <div id="fleet-gps-map" class="w-full h-[380px] rounded-xl bg-slate-900 border border-slate-800 z-10"></div>
+
+            <!-- Send Manual GPS Ping -->
+            <form id="manual-gps-form" class="grid grid-cols-2 sm:grid-cols-5 gap-2 pt-2 border-t border-slate-800">
+                <select id="ping-vehicle-select" class="bg-slate-900 border border-slate-700 rounded-lg px-2 py-1.5 text-xs text-slate-200"></select>
+                <input id="ping-lat" type="number" step="0.0001" value="41.8781" placeholder="Latitude" required class="bg-slate-900 border border-slate-700 rounded-lg px-2 py-1.5 text-xs text-slate-200">
+                <input id="ping-lng" type="number" step="0.0001" value="-87.6298" placeholder="Longitude" required class="bg-slate-900 border border-slate-700 rounded-lg px-2 py-1.5 text-xs text-slate-200">
+                <input id="ping-speed" type="number" step="0.1" value="82.5" placeholder="Speed km/h" required class="bg-slate-900 border border-slate-700 rounded-lg px-2 py-1.5 text-xs text-slate-200">
+                <button type="submit" class="px-3 py-1.5 rounded-lg bg-slate-800 hover:bg-slate-700 text-blue-300 text-xs font-bold border border-slate-700">
+                    Send GPS Ping
+                </button>
+            </form>
+        </div>
+
+        <!-- Live Telemetry Feed -->
+        <div class="glass-panel p-4 rounded-xl border border-slate-800 flex flex-col">
+            <h3 class="text-sm font-bold text-slate-100 mb-3">Live Vehicle Coordinates &amp; ETA</h3>
+            <div id="live-gps-feed" class="space-y-2.5 overflow-y-auto max-h-[420px] flex-1"></div>
+        </div>
+    </div>
+
+    <!-- Route Optimization & Traffic-Aware Planning -->
+    <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+        <!-- 4-Strategy Route Planner -->
+        <div class="glass-panel p-5 rounded-xl border border-slate-800 space-y-4">
+            <div>
+                <h3 class="text-sm font-bold text-slate-100">Route Optimization Planner</h3>
+                <p class="text-xs text-slate-400">Compares Shortest, Fastest, Traffic-Avoidance, and Fuel-Efficient routes.</p>
+            </div>
+            <form id="route-planner-form" class="grid grid-cols-1 sm:grid-cols-3 gap-2">
+                <input id="route-origin" type="text" value="Chicago" placeholder="Origin city" required class="bg-slate-900 border border-slate-700 rounded-lg px-3 py-2 text-xs text-slate-200">
+                <input id="route-destination" type="text" value="Detroit" placeholder="Destination city" required class="bg-slate-900 border border-slate-700 rounded-lg px-3 py-2 text-xs text-slate-200">
+                <button type="submit" class="px-4 py-2 rounded-lg bg-blue-600 hover:bg-blue-500 text-white text-xs font-bold">
+                    Compare 4 Routes
+                </button>
+            </form>
+            <div id="route-options-container" class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                <div class="text-xs text-slate-500 col-span-2">Enter an origin and destination to evaluate route alternatives.</div>
+            </div>
+        </div>
+
+        <!-- Traffic-Aware Rerouting -->
+        <div class="glass-panel p-5 rounded-xl border border-slate-800 space-y-4">
+            <div>
+                <h3 class="text-sm font-bold text-slate-100">Traffic-Aware Route Recalculation</h3>
+                <p class="text-xs text-slate-400">Checks live traffic conditions on active trips and recommends alternative corridors.</p>
+            </div>
+            <div class="flex flex-col sm:flex-row gap-2">
+                <select id="traffic-trip-select" class="flex-1 bg-slate-900 border border-slate-700 rounded-lg px-3 py-2 text-xs text-slate-200"></select>
+                <button onclick="Operations.simulateTrafficRefresh()" class="px-4 py-2 rounded-lg bg-amber-600 hover:bg-amber-500 text-slate-950 text-xs font-bold whitespace-nowrap">
+                    Refresh Traffic &amp; Check Reroute
+                </button>
+            </div>
+            <div id="traffic-recommendation-box" class="hidden"></div>
+        </div>
+    </div>
+</section>
